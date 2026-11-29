@@ -5888,26 +5888,6 @@
       "url": "https://raw.githubusercontent.com/Ashkan-m/v2ray/main/Sub.txt"
     },
     {
-      "name": "gh-Ashkan-m-v2ray-Sub2",
-      "url": "https://raw.githubusercontent.com/Ashkan-m/v2ray/main/Sub2.txt"
-    },
-    {
-      "name": "gh-Ashkan-m-v2ray-Sub3",
-      "url": "https://raw.githubusercontent.com/Ashkan-m/v2ray/main/Sub3.txt"
-    },
-    {
-      "name": "gh-Ashkan-m-v2ray-sub-1",
-      "url": "https://raw.githubusercontent.com/ZywChannel/free/main/sub"
-    },
-    {
-      "name": "gh-Ashkan-m-v2ray-sub-2",
-      "url": "https://raw.githubusercontent.com/ZY-404/v2ray/main/v2ray.txt"
-    },
-    {
-      "name": "gh-Ashkan-m-v2ray-sub-3",
-      "url": "https://raw.githubusercontent.com/zhlx2835/freefq/main/v2"
-    },
-    {
       "name": "gh-Ashkan-m-v2ray-sub-5",
       "url": "https://raw.githubusercontent.com/yebekhe/vpn-fail/main/sub-link"
     },
@@ -5929,83 +5909,84 @@
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-10",
-      "url": "https://igdux.top/Aep8#"
+      "url": "https://igdux.top/Aep8#",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-12",
-      "url": "https://igdux.top/c6sh"
+      "url": "https://igdux.top/c6sh",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-13",
-      "url": "https://igdux.top/wMEN"
+      "url": "https://igdux.top/wMEN",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-14",
-      "url": "https://igdux.top/Ydzr"
+      "url": "https://igdux.top/Ydzr",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-15",
       "url": "https://raw.githubusercontent.com/HenryPorternew/sub/refs/heads/main/raw.txt"
     },
     {
-      "name": "gh-Ashkan-m-v2ray-sub-18",
-      "url": "https://raw.githubusercontent.com/xhmotor/V2rayn/main/v2rayn"
-    },
-    {
-      "name": "gh-Ashkan-m-v2ray-sub-19",
-      "url": "https://raw.githubusercontent.com/10ium/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt"
-    },
-    {
-      "name": "gh-Ashkan-m-v2ray-sub-20",
-      "url": "https://raw.githubusercontent.com/245237866/v2rayn/main/everydaynode"
-    },
-    {
       "name": "gh-Ashkan-m-v2ray-sub-22",
-      "url": "https://raw.githubusercontent.com/AB841V0N/Warp-ON-Warp/main/AB_841-Warp-ON-Warp"
-    },
-    {
-      "name": "gh-Ashkan-m-v2ray-sub-23",
-      "url": "https://raw.githubusercontent.com/adiwzx/freenode/main/adispeed.txt"
+      "url": "https://raw.githubusercontent.com/AB841V0N/Warp-ON-Warp/main/AB_841-Warp-ON-Warp",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-24",
-      "url": "https://raw.githubusercontent.com/aiboboxx/v2rayfree/main/v2"
+      "url": "https://raw.githubusercontent.com/aiboboxx/v2rayfree/main/v2",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-25",
-      "url": "https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/sub.txt"
-    },
-    {
-      "name": "gh-Ashkan-m-v2ray-sub-29",
-      "url": "https://raw.githubusercontent.com/AzadNetCH/Clash/main/AzadNet_iOS.txt"
-    },
-    {
-      "name": "gh-Ashkan-m-v2ray-sub-31",
-      "url": "https://raw.githubusercontent.com/baipiao0/baipiao02/main/v2ray"
+      "url": "https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/sub.txt",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-32",
-      "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/refs/heads/main/Splitted-By-Protocol/vmess.txt"
+      "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/refs/heads/main/Splitted-By-Protocol/vmess.txt",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-33",
-      "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/refs/heads/main/Splitted-By-Protocol/vless.txt"
+      "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/refs/heads/main/Splitted-By-Protocol/vless.txt",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-34",
-      "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/refs/heads/main/Splitted-By-Protocol/trojan.txt"
+      "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/refs/heads/main/Splitted-By-Protocol/trojan.txt",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-35",
-      "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/refs/heads/main/Splitted-By-Protocol/ss.txt"
-    },
-    {
-      "name": "gh-Ashkan-m-v2ray-sub-36",
-      "url": "https://raw.githubusercontent.com/wrfree/free/main/v2"
-    },
-    {
-      "name": "gh-Ashkan-m-v2ray-sub-37",
-      "url": "https://raw.githubusercontent.com/w1770946466/Auto_proxy/main/Long_term_subscription8"
+      "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/refs/heads/main/Splitted-By-Protocol/ss.txt",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-38",
@@ -6069,7 +6050,10 @@
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-56",
-      "url": "https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/v2ray.txt"
+      "url": "https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/v2ray.txt",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-57",
@@ -6201,107 +6185,98 @@
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-100",
-      "url": "https://raw.githubusercontent.com/mfuu/v2ray/master/merge/merge.txt"
+      "url": "https://raw.githubusercontent.com/mfuu/v2ray/master/merge/merge.txt",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-102",
-      "url": "https://raw.githubusercontent.com/V2RAYCONFIGSPOOL/V2RAY_SUB/refs/heads/main/v2ray_configs.txt"
-    },
-    {
-      "name": "gh-Ashkan-m-v2ray-sub-104",
-      "url": "https://raw.githubusercontent.com/Mohammadgb0078/IRV2ray/main/vless.txt"
+      "url": "https://raw.githubusercontent.com/V2RAYCONFIGSPOOL/V2RAY_SUB/refs/heads/main/v2ray_configs.txt",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-105",
-      "url": "https://raw.githubusercontent.com/mortezmorteza20202/mortezavpn/refs/heads/main/mortezavpn.txt"
+      "url": "https://raw.githubusercontent.com/mortezmorteza20202/mortezavpn/refs/heads/main/mortezavpn.txt",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-107",
-      "url": "https://raw.githubusercontent.com/Mr8AHAL/v2ray/main/SERVER.txt"
-    },
-    {
-      "name": "gh-Ashkan-m-v2ray-sub-108",
-      "url": "https://raw.githubusercontent.com/mraliasadi8831/Subscription-/main/profiles.txt"
+      "url": "https://raw.githubusercontent.com/Mr8AHAL/v2ray/main/SERVER.txt",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-109",
-      "url": "https://raw.githubusercontent.com/MrPooyaX/VpnsFucking/main/Shenzo.txt"
-    },
-    {
-      "name": "gh-Ashkan-m-v2ray-sub-110",
-      "url": "https://raw.githubusercontent.com/nasheep/FreeNode/main/v2ray/PlayLab"
-    },
-    {
-      "name": "gh-Ashkan-m-v2ray-sub-111",
-      "url": "https://raw.githubusercontent.com/liketolivefree/kobabi/refs/heads/main/sub.txt"
+      "url": "https://raw.githubusercontent.com/MrPooyaX/VpnsFucking/main/Shenzo.txt",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-113",
-      "url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/Protocols/vless.txt"
-    },
-    {
-      "name": "gh-Ashkan-m-v2ray-sub-115",
-      "url": "https://raw.githubusercontent.com/NicProxy/V2ray/main/configs"
+      "url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/Protocols/vless.txt",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-118",
-      "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt"
+      "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-120",
       "url": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub"
     },
     {
-      "name": "gh-Ashkan-m-v2ray-sub-121",
-      "url": "https://raw.githubusercontent.com/sami-soft/v2rayN_proxy/main/new1.txt"
-    },
-    {
-      "name": "gh-Ashkan-m-v2ray-sub-125",
-      "url": "https://raw.githubusercontent.com/Surfboardv2ray/v2ray-worker-sub/master/Eternity"
-    },
-    {
       "name": "gh-Ashkan-m-v2ray-sub-126",
-      "url": "https://subrostunnel.vercel.app/wl.txt"
-    },
-    {
-      "name": "gh-Ashkan-m-v2ray-sub-127",
-      "url": "https://raw.githubusercontent.com/TelAB841Conf/AB_841-config-Free-X-ray/refs/heads/main/X-ray_Server-Free#AB-841"
-    },
-    {
-      "name": "gh-Ashkan-m-v2ray-sub-128",
-      "url": "https://raw.githubusercontent.com/Tenerome/v2ray/main/vmess.txt"
-    },
-    {
-      "name": "gh-Ashkan-m-v2ray-sub-129",
-      "url": "https://raw.githubusercontent.com/tjyu010/FreeNodes/master/nodes/merged.txt"
-    },
-    {
-      "name": "gh-Ashkan-m-v2ray-sub-130",
-      "url": "https://raw.githubusercontent.com/tkamirparsa/Javid-shah/refs/heads/main/Sub.text"
+      "url": "https://subrostunnel.vercel.app/wl.txt",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-131",
-      "url": "https://raw.githubusercontent.com/V2RET-V2RET-V2RET-V2RET-V2RET-V2RET/v2ret/main/sub.txt"
+      "url": "https://raw.githubusercontent.com/V2RET-V2RET-V2RET-V2RET-V2RET-V2RET/v2ret/main/sub.txt",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-132",
-      "url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/all_configs.txt"
+      "url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/all_configs.txt",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-134",
-      "url": "https://shadowmere.xyz/api/b64sub/"
-    },
-    {
-      "name": "gh-Ashkan-m-v2ray-sub-135",
-      "url": "https://raw.githubusercontent.com/xiyaowong/freeFQ/main/v2ray"
+      "url": "https://shadowmere.xyz/api/b64sub/",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-136",
-      "url": "http://cachefly.cachefly.net/10mb.test"
+      "url": "http://cachefly.cachefly.net/10mb.test",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-137",
-      "url": "https://www.google.com/generate_204"
+      "url": "https://www.google.com/generate_204",
+      "disabled": true,
+      "disabled_at": "2026-11-29T07:10:47Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-tqsmmm-v2ray-sub-sub",
