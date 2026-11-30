@@ -6881,6 +6881,1229 @@
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-657",
       "url": "https://raw.githubusercontent.com/kort0881/sbornik-vless/refs/heads/main/subs/trojan_004.txt"
+    },
+    {
+      "name": "gh-ramram33-v2ray4free1-sub-telegram-configs-base64",
+      "url": "https://raw.githubusercontent.com/ramram33/v2ray4free1-sub/main/telegram_configs_base64.txt"
+    },
+    {
+      "name": "gh-BIN-Network-Free-VPN-Configs-all",
+      "url": "https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/all.txt"
+    },
+    {
+      "name": "gh-BIN-Network-Free-VPN-Configs-vless",
+      "url": "https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/vless.txt"
+    },
+    {
+      "name": "gh-BIN-Network-Free-VPN-Configs-vmess",
+      "url": "https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/vmess.txt"
+    },
+    {
+      "name": "gh-scarletjess77-kova-sub-1",
+      "url": "https://aka.ms/winget-manifest.installer.1.9.0.schema.json"
+    },
+    {
+      "name": "gh-scarletjess77-kova-sub-1-2",
+      "url": "https://aka.ms/winget-manifest.defaultLocale.1.9.0.schema.json"
+    },
+    {
+      "name": "gh-scarletjess77-kova-sub-2",
+      "url": "https://scarletjess77.github.io/kova/"
+    },
+    {
+      "name": "gh-scarletjess77-kova-sub-1-3",
+      "url": "https://aka.ms/winget-manifest.version.1.9.0.schema.json"
+    },
+    {
+      "name": "gh-igareck-vpn-configs-for-russia-WHITE-SNI-RU-all",
+      "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-SNI-RU-all.txt"
+    },
+    {
+      "name": "gh-igareck-vpn-configs-for-russia-sub-1-2",
+      "url": "https://wolkewolkewolke.zip/xrCyxOQH6HOe952fVtzKMGDN"
+    },
+    {
+      "name": "gh-igareck-vpn-configs-for-russia-sub-2-2",
+      "url": "https://lowkeykick.site/199ea8c3e6efa36c7e56a280838830757b806540"
+    },
+    {
+      "name": "gh-igareck-vpn-configs-for-russia-sub-7-2",
+      "url": "https://cdn-26.privacyguides.net/cFwsJGX85KZ4INwnDHvVxs0G"
+    },
+    {
+      "name": "gh-igareck-vpn-configs-for-russia-sub-10-2",
+      "url": "https://cdn.yuvalbloch.com/hFu8FeeWjl9Fq4djXVFzuKPn"
+    },
+    {
+      "name": "gh-igareck-vpn-configs-for-russia-sub-12-2",
+      "url": "https://capera.tel/H9AExWAVK0rWaHRuXZ8LZCb6"
+    },
+    {
+      "name": "gh-igareck-vpn-configs-for-russia-sub-13-2",
+      "url": "https://fdmf.ch/QCjqMFJumKjWgB7BFaOc04dN"
+    },
+    {
+      "name": "gh-igareck-vpn-configs-for-russia-sub-14-2",
+      "url": "https://tomorefreedomitis.com/BiBLE9ERvDcO0mBoGZKzZTAm"
+    },
+    {
+      "name": "gh-igareck-vpn-configs-for-russia-sub-15-2",
+      "url": "https://rot.ronaak.eu:4433/iUFRXvAp3E3MHDiJ8453BaaM"
+    },
+    {
+      "name": "gh-igareck-vpn-configs-for-russia-sub-16-2",
+      "url": "https://cryptomeanscryptography.club/TfDS3X50Rf3dR5x3Q3vLS25o"
+    },
+    {
+      "name": "gh-igareck-vpn-configs-for-russia-sub-17-2",
+      "url": "https://api.mittarovo.cz/5E8310CF0A"
+    },
+    {
+      "name": "gh-igareck-vpn-configs-for-russia-sub-20-2",
+      "url": "https://dev-test.catcat.pictures/Fj7VnJi1mjigUKBb2rJ1TeWJ"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-1",
+      "url": "https://thordata.github.io/awesome-free-proxy-list/data/clash/all.yaml"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-2",
+      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/clash/all.yaml"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-3",
+      "url": "https://thordata.github.io/awesome-free-proxy-list/data/clash/http.yaml"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-4",
+      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/clash/http.yaml"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-5",
+      "url": "https://thordata.github.io/awesome-free-proxy-list/data/clash/socks5.yaml"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-6",
+      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/clash/socks5.yaml"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-7",
+      "url": "https://thordata.github.io/awesome-free-proxy-list/data/clash/fast.yaml"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-8",
+      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/clash/fast.yaml"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-9",
+      "url": "https://thordata.github.io/awesome-free-proxy-list/data/clash/high-anon.yaml"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-10",
+      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/clash/high-anon.yaml"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-11",
+      "url": "https://thordata.github.io/awesome-free-proxy-list/data/clash/stable.yaml"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-12",
+      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/clash/stable.yaml"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-13",
+      "url": "https://thordata.github.io/awesome-free-proxy-list/data/v2ray/all.txt"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-14",
+      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/v2ray/all.txt"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-15",
+      "url": "https://thordata.github.io/awesome-free-proxy-list/data/links/http.txt"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-16",
+      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/links/http.txt"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-17",
+      "url": "https://thordata.github.io/awesome-free-proxy-list/data/links/socks5.txt"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-18",
+      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/links/socks5.txt"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-19",
+      "url": "https://thordata.github.io/awesome-free-proxy-list/data/links/all.txt"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-20",
+      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/links/all.txt"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-21",
+      "url": "https://thordata.github.io/awesome-free-proxy-list/data/links/high-anon.txt"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-22",
+      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/links/high-anon.txt"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-23",
+      "url": "https://thordata.github.io/awesome-free-proxy-list/data/links/stable.txt"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-24",
+      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/links/stable.txt"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-1-2",
+      "url": "http://138.68.60.8:8080"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-2-2",
+      "url": "http://159.203.61.169:3128"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-3-2",
+      "url": "http://12.50.107.221:80"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-4-2",
+      "url": "http://12.50.107.219:80"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-5-2",
+      "url": "http://109.199.119.160:80"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-6-2",
+      "url": "http://134.209.29.120:80"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-7-2",
+      "url": "http://16.163.88.228:80"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-8-2",
+      "url": "http://161.35.70.249:80"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-9-2",
+      "url": "http://165.154.236.214:80"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-10-2",
+      "url": "http://103.237.102.191:11111"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-11-2",
+      "url": "http://115.239.234.43:7302"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-12-2",
+      "url": "http://139.162.78.109:3128"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-13-2",
+      "url": "http://144.124.251.24:10326"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-14-2",
+      "url": "http://137.66.1.45:80"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-15-2",
+      "url": "http://133.18.234.13:80"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-16-2",
+      "url": "http://13.203.194.96:80"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-17-2",
+      "url": "http://158.247.125.5:9443"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-18-2",
+      "url": "http://130.110.103.245:3128"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-19-2",
+      "url": "http://128.199.202.122:8080"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-20-2",
+      "url": "http://116.203.139.209:1080"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-21-2",
+      "url": "http://103.65.237.92:5678"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-22-2",
+      "url": "http://103.156.17.83:8080"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-23-2",
+      "url": "http://144.124.251.24:10602"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-24-2",
+      "url": "http://144.124.251.24:10763"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-25",
+      "url": "http://139.59.1.14:8080"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-26",
+      "url": "http://116.202.108.111:3128"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-27",
+      "url": "http://176.111.37.5:39811"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-28",
+      "url": "http://144.124.251.24:10097"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-29",
+      "url": "http://144.124.251.24:10088"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-30",
+      "url": "http://144.124.251.24:10878"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-31",
+      "url": "http://144.124.251.24:10846"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-32",
+      "url": "http://139.59.103.183:80"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-33",
+      "url": "http://102.244.78.61:8082"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-34",
+      "url": "http://120.136.23.176:8800"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-35",
+      "url": "http://116.203.139.209:5678"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-36",
+      "url": "http://102.244.78.61:8090"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-37",
+      "url": "http://102.244.78.61:8083"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-38",
+      "url": "http://102.244.78.61:8084"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-39",
+      "url": "http://102.244.78.61:8089"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-40",
+      "url": "http://128.140.113.110:1080"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-41",
+      "url": "http://128.140.113.110:8081"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-42",
+      "url": "http://120.26.104.146:9098"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-43",
+      "url": "http://120.26.104.146:9080"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-44",
+      "url": "http://121.43.109.88:8080"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-45",
+      "url": "http://149.129.226.9:32768"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-46",
+      "url": "http://149.129.226.9:100"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-47",
+      "url": "http://129.153.97.250:9443"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-48",
+      "url": "http://104.168.132.240:3128"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-49",
+      "url": "http://121.43.154.123:9080"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-50",
+      "url": "http://121.43.154.123:8008"
+    },
+    {
+      "name": "gh-Thordata-awesome-free-proxy-list-sub-51",
+      "url": "http://158.101.152.7:7890"
+    },
+    {
+      "name": "gh-WLget-V2Ray-configs-64-ConfigSub-list",
+      "url": "https://raw.githubusercontent.com/WLget/V2Ray_configs_64/master/ConfigSub_list.txt"
+    },
+    {
+      "name": "gh-0xRadikal-Free-v2ray-Configs-clash-4",
+      "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/heavy/clash.yaml",
+      "format": "clash_yaml"
+    },
+    {
+      "name": "gh-nichecer-v2ray-node-share-sub",
+      "url": "https://raw.githubusercontent.com/nichecer/v2ray-node-share/main/sub.txt"
+    },
+    {
+      "name": "gh-nichecer-v2ray-node-share-nodes",
+      "url": "https://raw.githubusercontent.com/nichecer/v2ray-node-share/main/nodes.txt"
+    },
+    {
+      "name": "gh-ermaozi-get-subscribe-clash",
+      "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/reachable/clash.yml",
+      "format": "clash_yaml"
+    },
+    {
+      "name": "gh-ermaozi-get-subscribe-v2ray",
+      "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/reachable/v2ray.txt"
+    },
+    {
+      "name": "gh-Diversan313-apex-parser-alive-plain-trojan",
+      "url": "https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/other/protocols/trojan/alive_plain_trojan.txt"
+    },
+    {
+      "name": "gh-Diversan313-apex-parser-alive-trojan",
+      "url": "https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/other/protocols/trojan/alive_trojan.txt"
+    },
+    {
+      "name": "gh-Diversan313-apex-parser-alive-plain-vless",
+      "url": "https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/other/protocols/vless/alive_plain_vless.txt"
+    },
+    {
+      "name": "gh-Diversan313-apex-parser-alive-vless",
+      "url": "https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/other/protocols/vless/alive_vless.txt"
+    },
+    {
+      "name": "gh-whoahaow-rjsxrd-sub-167",
+      "url": "https://translate.yandex.ru/translate?url=https://raw.githubusercontent.com/v0id9/vpn-configs/refs/heads/main/vpn.txt"
+    },
+    {
+      "name": "gh-VPNLK-online-VPNLK-online-vmess-sub",
+      "url": "https://raw.githubusercontent.com/VPNLK-online/VPNLK.online/main/configs/vmess-sub.txt"
+    },
+    {
+      "name": "gh-VPNLK-online-VPNLK-online-vmess",
+      "url": "https://raw.githubusercontent.com/VPNLK-online/VPNLK.online/main/configs/vmess.txt"
+    },
+    {
+      "name": "gh-Au1rxx-free-vpn-subscriptions-clash",
+      "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+      "format": "clash_yaml"
+    },
+    {
+      "name": "gh-Au1rxx-free-vpn-subscriptions-clash-0001",
+      "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0001.yaml"
+    },
+    {
+      "name": "gh-Au1rxx-free-vpn-subscriptions-clash-0002",
+      "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0002.yaml",
+      "format": "clash_yaml"
+    },
+    {
+      "name": "gh-LoneKingCode-free-proxy-db-trojan",
+      "url": "https://raw.githubusercontent.com/LoneKingCode/free-proxy-db/main/proxies/trojan.txt"
+    },
+    {
+      "name": "gh-LoneKingCode-free-proxy-db-v2ray",
+      "url": "https://raw.githubusercontent.com/LoneKingCode/free-proxy-db/main/proxies/v2ray.txt"
+    },
+    {
+      "name": "gh-LoneKingCode-free-proxy-db-vless",
+      "url": "https://raw.githubusercontent.com/LoneKingCode/free-proxy-db/main/proxies/vless.txt"
+    },
+    {
+      "name": "gh-NodeOOF-v2rayconfigtoPattNG-configs",
+      "url": "https://raw.githubusercontent.com/NodeOOF/v2rayconfigtoPattNG/main/configs.txt"
+    },
+    {
+      "name": "gh-ramin00542-GO-V2rayCollector-V2-telegram-all",
+      "url": "https://raw.githubusercontent.com/ramin00542/GO_V2rayCollector_V2/main/archive/all/telegram_all.txt"
+    },
+    {
+      "name": "gh-ramin00542-GO-V2rayCollector-V2-telegram-all-2",
+      "url": "https://raw.githubusercontent.com/ramin00542/GO_V2rayCollector_V2/main/output/temporary/telegram_all.txt"
+    },
+    {
+      "name": "gh-ramin00542-GO-V2rayCollector-V2-telegram-all-3",
+      "url": "https://raw.githubusercontent.com/ramin00542/GO_V2rayCollector_V2/main/archive/daily/2026-11-01/telegram_all.txt"
+    },
+    {
+      "name": "gh-ramin00542-GO-V2rayCollector-V2-telegram-all-4",
+      "url": "https://raw.githubusercontent.com/ramin00542/GO_V2rayCollector_V2/main/archive/daily/2026-11-02/telegram_all.txt"
+    },
+    {
+      "name": "gh-NiREvil-vless-cf-for-pattng",
+      "url": "https://raw.githubusercontent.com/NiREvil/vless/main/sub/cf-for-pattng.txt"
+    },
+    {
+      "name": "gh-xyfqzy-free-nodes-clash",
+      "url": "https://raw.githubusercontent.com/xyfqzy/free-nodes/main/docs/subscriptions/clash.yaml",
+      "format": "clash_yaml"
+    },
+    {
+      "name": "gh-xyfqzy-free-nodes-base64",
+      "url": "https://raw.githubusercontent.com/xyfqzy/free-nodes/main/docs/subscriptions/base64.txt"
+    },
+    {
+      "name": "gh-clashfreenodecom-clashfreenode-com-clash-20260910",
+      "url": "https://raw.githubusercontent.com/clashfreenodecom/clashfreenode.com/main/feed/clash-20260910.yaml",
+      "format": "clash_yaml"
+    },
+    {
+      "name": "gh-clashfreenodecom-clashfreenode-com-clash-20260913",
+      "url": "https://raw.githubusercontent.com/clashfreenodecom/clashfreenode.com/main/feed/clash-20260913.yaml",
+      "format": "clash_yaml"
+    },
+    {
+      "name": "gh-clashfreenodecom-clashfreenode-com-clash-20260916",
+      "url": "https://raw.githubusercontent.com/clashfreenodecom/clashfreenode.com/main/feed/clash-20260916.yaml",
+      "format": "clash_yaml"
+    },
+    {
+      "name": "gh-mhyrzt-xrat-sub-1",
+      "url": "https://aur.archlinux.org/packages/xrat-bin"
+    },
+    {
+      "name": "gh-mhyrzt-xrat-sub-2",
+      "url": "https://aur.archlinux.org/packages/xrat"
+    },
+    {
+      "name": "gh-mhyrzt-xrat-sub-3",
+      "url": "https://aur.archlinux.org/xrat-bin.git"
+    },
+    {
+      "name": "gh-mhyrzt-xrat-sub-4",
+      "url": "https://aur.archlinux.org/xrat.git"
+    },
+    {
+      "name": "gh-mhyrzt-xrat-sub-1-2",
+      "url": "https://rustup.rs/"
+    },
+    {
+      "name": "gh-mhyrzt-xrat-sub-1-3",
+      "url": "https://1.1.1.1/dns-query"
+    },
+    {
+      "name": "gh-mhyrzt-xrat-sub-2-2",
+      "url": "https://www.gstatic.com/generate_204"
+    },
+    {
+      "name": "gh-mhyrzt-xrat-sub-3-2",
+      "url": "https://cachefly.cachefly.net/50mb.test"
+    },
+    {
+      "name": "gh-luckylukam-tel-fetch1-clash",
+      "url": "https://raw.githubusercontent.com/luckylukam/tel-fetch1/main/output/clash.yaml",
+      "format": "clash_yaml"
+    },
+    {
+      "name": "gh-luckylukam-tel-fetch1-clash-untested",
+      "url": "https://raw.githubusercontent.com/luckylukam/tel-fetch1/main/output/clash_untested.yaml",
+      "format": "clash_yaml"
+    },
+    {
+      "name": "gh-luckylukam-tel-fetch1-configs-plain",
+      "url": "https://raw.githubusercontent.com/luckylukam/tel-fetch1/main/output/configs_plain.txt"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-1",
+      "url": "https://vless.svinakraft.workers.dev/"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-2",
+      "url": "https://vless.svinakraft.workers.dev/fastest.txt"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-4",
+      "url": "https://vless.svinakraft.workers.dev/Top500.txt"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-5",
+      "url": "https://vless.svinakraft.workers.dev/vless.txt"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-6",
+      "url": "https://vless.svinakraft.workers.dev/hysteria2.txt"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-7",
+      "url": "https://vless.svinakraft.workers.dev/trojan.txt"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-8",
+      "url": "https://vless.svinakraft.workers.dev/ss.txt"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-9",
+      "url": "https://vless.svinakraft.workers.dev/vmess.txt"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-10",
+      "url": "https://vless.svinakraft.workers.dev/{file}"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-11",
+      "url": "https://raw.githubusercontent.com/svinakraft-maker/FlareFeed/main/public/{file}"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-12",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/svinakraft-maker/FlareFeed/main/public/{file}"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-13",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/svinakraft-maker/FlareFeed/main/public/{file}"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-14",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/svinakraft-maker/FlareFeed/main/public/{file}"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-15",
+      "url": "https://hk.gh-proxy.org/https://raw.githubusercontent.com/svinakraft-maker/FlareFeed/main/public/{file}"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-16",
+      "url": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/svinakraft-maker/FlareFeed/main/public/{file}"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-17",
+      "url": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/svinakraft-maker/FlareFeed/main/public/{file}"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-18",
+      "url": "https://www.happ.su/"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-19",
+      "url": "https://v2raytun.com/"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-20",
+      "url": "https://apps.apple.com/app/shadowrocket/id932747118"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-21",
+      "url": "https://apps.apple.com/app/streisand/id6450534064"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-22",
+      "url": "https://vless.svinakraft.workers.dev/llms.txt"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-23",
+      "url": "https://vless.svinakraft.workers.dev/llms-full.txt"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-24",
+      "url": "https://vless.svinakraft.workers.dev/subscriptions.json"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-25",
+      "url": "https://vless.svinakraft.workers.dev/sitemap.xml"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-sub-26",
+      "url": "https://vless.svinakraft.workers.dev/robots.txt"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-trojan",
+      "url": "https://raw.githubusercontent.com/svinakraft-maker/FlareFeed/main/public/trojan.txt"
+    },
+    {
+      "name": "gh-svinakraft-maker-FlareFeed-vmess",
+      "url": "https://raw.githubusercontent.com/svinakraft-maker/FlareFeed/main/public/vmess.txt"
+    },
+    {
+      "name": "gh-Arianlavi-RebeldevConfig-all-subscriptions",
+      "url": "https://raw.githubusercontent.com/Arianlavi/RebeldevConfig/main/RebelLink/all_subscriptions.txt"
+    },
+    {
+      "name": "gh-Arianlavi-RebeldevConfig-ss-subscriptions",
+      "url": "https://raw.githubusercontent.com/Arianlavi/RebeldevConfig/main/RebelLink/ss_subscriptions.txt"
+    },
+    {
+      "name": "gh-Arianlavi-RebeldevConfig-vless-subscriptions",
+      "url": "https://raw.githubusercontent.com/Arianlavi/RebeldevConfig/main/RebelLink/vless_subscriptions.txt"
+    },
+    {
+      "name": "gh-nodesfree-v2raynode-clash",
+      "url": "https://raw.githubusercontent.com/nodesfree/v2raynode/main/subscribe/clash.yml",
+      "format": "clash_yaml"
+    },
+    {
+      "name": "gh-nodesfree-v2raynode-v2ray",
+      "url": "https://raw.githubusercontent.com/nodesfree/v2raynode/main/subscribe/v2ray.txt"
+    },
+    {
+      "name": "gh-YawStar-Proxy-Hunter-proxy-configs",
+      "url": "https://raw.githubusercontent.com/YawStar/Proxy-Hunter/main/configs/proxy_configs.txt"
+    },
+    {
+      "name": "gh-YawStar-Proxy-Hunter-proxy-configs-deduplicated",
+      "url": "https://raw.githubusercontent.com/YawStar/Proxy-Hunter/main/configs/proxy_configs_deduplicated.txt"
+    },
+    {
+      "name": "gh-YawStar-Proxy-Hunter-proxy-configs-tested",
+      "url": "https://raw.githubusercontent.com/YawStar/Proxy-Hunter/main/configs/proxy_configs_tested.txt"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-1",
+      "url": "https://raw.githubusercontent.com/mheidari98/.proxy/main/all,base64"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-2",
+      "url": "https://raw.githubusercontent.com/ssrsub/ssr/refs/heads/master/trojan.txt"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-3",
+      "url": "https://raw.githubusercontent.com/Firmfox/proxify/main/v2ray_configs/seperated_by_protocol/trojan.txt"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-5",
+      "url": "https://raw.githubusercontent.com/xyfqzy/free-nodes/main/nodes/trojan.txt"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-7",
+      "url": "https://raw.githubusercontent.com/ezgy1984/Aggregated-Split-ProxyList/refs/heads/main/trojan.txt"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-8",
+      "url": "https://raw.githubusercontent.com/ssrsub/ssr/refs/heads/master/vless.txt"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-9",
+      "url": "https://raw.githubusercontent.com/Firmfox/proxify/main/v2ray_configs/seperated_by_protocol/vless.txt"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-10",
+      "url": "https://ivuxy.tech/v.txt"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-12",
+      "url": "https://raw.githubusercontent.com/xyfqzy/free-nodes/main/nodes/vless.txt"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-13",
+      "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt,base64"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-14",
+      "url": "https://vlesskey.com/,curl:1-/key/-vless"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-15",
+      "url": "https://openkeys.net/,curl:1-/key/-vless"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-16",
+      "url": "https://raw.githubusercontent.com/xq1337/proxy-list1337/refs/heads/main/filtered_vless.txt"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-17",
+      "url": "https://raw.githubusercontent.com/slxkware/Vless-list/refs/heads/main/Black%20Vless.txt"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-18",
+      "url": "https://raw.githubusercontent.com/slxkware/Vless-list/refs/heads/main/White%20Vless.txt"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-19",
+      "url": "https://blankpaper.ir/free-sub/gh_gfp"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-3-2",
+      "url": "https://raw.githubusercontent.com/vxiaov/free_proxies/refs/heads/main/links.txt"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-7-2",
+      "url": "https://raw.githubusercontent.com/ssrsub/ssr/refs/heads/master/vmess.txt"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-8-2",
+      "url": "https://raw.githubusercontent.com/Firmfox/proxify/main/v2ray_configs/seperated_by_protocol/vmess.txt"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-10-2",
+      "url": "https://raw.githubusercontent.com/xyfqzy/free-nodes/main/nodes/vmess.txt"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-1-2",
+      "url": "https://raw.githubusercontent.com/ssrsub/ssr/refs/heads/master/ss.txt"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-2-2",
+      "url": "https://raw.githubusercontent.com/Firmfox/proxify/main/v2ray_configs/seperated_by_protocol/shadowsocks.txt"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-4",
+      "url": "https://raw.githubusercontent.com/xyfqzy/free-nodes/main/nodes/shadowsocks.txt"
+    },
+    {
+      "name": "gh-gfpcom-free-proxy-list-sub-6",
+      "url": "https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/detailed/ss/1010.txt"
+    },
+    {
+      "name": "gh-Firmfox-Proxify-subscription-1",
+      "url": "https://raw.githubusercontent.com/Firmfox/Proxify/main/v2ray_configs/subscriptions/subscription-1.txt"
+    },
+    {
+      "name": "gh-Firmfox-Proxify-subscription-10",
+      "url": "https://raw.githubusercontent.com/Firmfox/Proxify/main/v2ray_configs/subscriptions/subscription-10.txt"
+    },
+    {
+      "name": "gh-Firmfox-Proxify-subscription-100",
+      "url": "https://raw.githubusercontent.com/Firmfox/Proxify/main/v2ray_configs/subscriptions/subscription-100.txt"
+    },
+    {
+      "name": "gh-Firmfox-Proxify-subscription-101",
+      "url": "https://raw.githubusercontent.com/Firmfox/Proxify/main/v2ray_configs/subscriptions/subscription-101.txt"
+    },
+    {
+      "name": "gh-lexariley-v2ray-sub1",
+      "url": "https://raw.githubusercontent.com/lexariley/v2ray/main/proxies/sub1.txt"
+    },
+    {
+      "name": "gh-lexariley-v2ray-sub10",
+      "url": "https://raw.githubusercontent.com/lexariley/v2ray/main/proxies/sub10.txt"
+    },
+    {
+      "name": "gh-lexariley-v2ray-sub2",
+      "url": "https://raw.githubusercontent.com/lexariley/v2ray/main/proxies/sub2.txt"
+    },
+    {
+      "name": "gh-lexariley-v2ray-sub3",
+      "url": "https://raw.githubusercontent.com/lexariley/v2ray/main/proxies/sub3.txt"
+    },
+    {
+      "name": "gh-nodesfree-clashnode-clash",
+      "url": "https://raw.githubusercontent.com/nodesfree/clashnode/main/subscribe/clash.yaml",
+      "format": "clash_yaml"
+    },
+    {
+      "name": "gh-nodesfree-clashnode-clash-2",
+      "url": "https://raw.githubusercontent.com/nodesfree/clashnode/main/subscribe/clash.yml",
+      "format": "clash_yaml"
+    },
+    {
+      "name": "gh-nodesfree-clashnode-v2ray",
+      "url": "https://raw.githubusercontent.com/nodesfree/clashnode/main/subscribe/v2ray.txt"
+    },
+    {
+      "name": "gh-15642875149-v2ray-convert-clash-clash",
+      "url": "https://raw.githubusercontent.com/15642875149/v2ray_convert_clash/main/clash.yaml",
+      "format": "clash_yaml"
+    },
+    {
+      "name": "gh-netio896-v2raysub-sub-1",
+      "url": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/hysteria2.txt|https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/ss.txt|https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/trojan.txt|https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/vless.txt|https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/vmess.txt|https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/all_sub.txt|https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt|https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub2.txt|https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub3.txt|https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub39.txt|https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub4.txt|https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/super-sub.txt|https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_Sub.txt|https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_base64_Sub.txt|https://raw.githubusercontent.com/barry-far/V2ray-config/main/Splitted-By-Protocol/ss.txt|https://raw.githubusercontent.com/barry-far/V2ray-config/main/Splitted-By-Protocol/ssr.txt|https://raw.githubusercontent.com/barry-far/V2ray-config/main/Splitted-By-Protocol/trojan.txt|https://raw.githubusercontent.com/barry-far/V2ray-config/main/Splitted-By-Protocol/vless.txt|https://raw.githubusercontent.com/barry-far/V2ray-config/main/Splitted-By-Protocol/vmess.txt|https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub1.txt|https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub2.txt|https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub3.txt|https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub4.txt|https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub5.txt|https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub6.txt|https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub7.txt|https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub8.txt|https://raw.githubusercontent.com/go4sharing/sub/main/clash.yaml|https://raw.githubusercontent.com/go4sharing/sub/main/sub.yaml|https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS_mobile.txt|https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/base64.txt|https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/all.yaml|https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/base64.txt|https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt|https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml|https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt"
+    },
+    {
+      "name": "gh-netio896-v2raysub-sub-1-2",
+      "url": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/hysteria2.txt"
+    },
+    {
+      "name": "gh-netio896-v2raysub-sub-16",
+      "url": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Splitted-By-Protocol/ssr.txt"
+    },
+    {
+      "name": "gh-netio896-v2raysub-sub-32",
+      "url": "https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/all.yaml"
+    },
+    {
+      "name": "gh-netio896-v2raysub-sub-33",
+      "url": "https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/base64.txt"
+    },
+    {
+      "name": "gh-netio896-v2raysub-sub-35",
+      "url": "https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml"
+    },
+    {
+      "name": "gh-alireza786786-V2RAY-BREACHING-THE-BARRIERS-10ium-VpnClashFaCollector-trojan",
+      "url": "https://raw.githubusercontent.com/alireza786786/V2RAY-BREACHING-THE-BARRIERS/main/sub/base64/10ium-VpnClashFaCollector-trojan.txt"
+    },
+    {
+      "name": "gh-alireza786786-V2RAY-BREACHING-THE-BARRIERS-10ium-VpnClashFaCollector-vless",
+      "url": "https://raw.githubusercontent.com/alireza786786/V2RAY-BREACHING-THE-BARRIERS/main/sub/base64/10ium-VpnClashFaCollector-vless.txt"
+    },
+    {
+      "name": "gh-alireza786786-V2RAY-BREACHING-THE-BARRIERS-10ium-VpnClashFaCollector-vmess",
+      "url": "https://raw.githubusercontent.com/alireza786786/V2RAY-BREACHING-THE-BARRIERS/main/sub/base64/10ium-VpnClashFaCollector-vmess.txt"
+    },
+    {
+      "name": "gh-alireza786786-V2RAY-BREACHING-THE-BARRIERS-3inker-v2ray-subscription-all-not-ru",
+      "url": "https://raw.githubusercontent.com/alireza786786/V2RAY-BREACHING-THE-BARRIERS/main/sub/base64/3inker-v2ray-subscription-all_not_ru.txt"
+    },
+    {
+      "name": "gh-davidzhao88-v2rayn-daily-subscription-v2rayn",
+      "url": "https://raw.githubusercontent.com/davidzhao88/v2rayn-daily-subscription/main/output/v2rayn.txt"
+    },
+    {
+      "name": "gh-akafshdouz-v2ray-sub-subscription",
+      "url": "https://raw.githubusercontent.com/akafshdouz/v2ray-sub/main/subscription.txt"
+    },
+    {
+      "name": "gh-MaxFreudDrethe-VCC-grpc",
+      "url": "https://raw.githubusercontent.com/MaxFreudDrethe/VCC/main/configs/grpc.txt"
+    },
+    {
+      "name": "gh-Mehinator-Derafsh-derafsh-sub",
+      "url": "https://raw.githubusercontent.com/Mehinator/Derafsh/main/derafsh_sub.txt"
+    },
+    {
+      "name": "gh-aishervin-xray-vless",
+      "url": "https://raw.githubusercontent.com/aishervin/xray/main/vless.txt"
+    },
+    {
+      "name": "gh-myominn062-svg-mk-studio-vpn-service-subscription-trojan",
+      "url": "https://raw.githubusercontent.com/myominn062-svg/mk-studio-vpn-service/main/subscription-trojan.txt"
+    },
+    {
+      "name": "gh-myominn062-svg-mk-studio-vpn-service-subscription-lite",
+      "url": "https://raw.githubusercontent.com/myominn062-svg/mk-studio-vpn-service/main/subscription-lite.txt"
+    },
+    {
+      "name": "gh-myominn062-svg-mk-studio-vpn-service-subscription-ss",
+      "url": "https://raw.githubusercontent.com/myominn062-svg/mk-studio-vpn-service/main/subscription-ss.txt"
+    },
+    {
+      "name": "gh-myominn062-svg-mk-studio-vpn-service-AE-sub",
+      "url": "https://raw.githubusercontent.com/myominn062-svg/mk-studio-vpn-service/main/countries/AE.sub.txt"
+    },
+    {
+      "name": "gh-pekanshowroom-arch-v2ray-best10-sub-all",
+      "url": "https://raw.githubusercontent.com/pekanshowroom-arch/v2ray-best10/main/output/sub-all.txt"
+    },
+    {
+      "name": "gh-pekanshowroom-arch-v2ray-best10-sub",
+      "url": "https://raw.githubusercontent.com/pekanshowroom-arch/v2ray-best10/main/output/sub.txt"
+    },
+    {
+      "name": "gh-pekanshowroom-arch-v2ray-best10-sub-01-base64",
+      "url": "https://raw.githubusercontent.com/pekanshowroom-arch/v2ray-best10/main/output/sub-01-base64.txt"
+    },
+    {
+      "name": "gh-pekanshowroom-arch-v2ray-best10-sub-01",
+      "url": "https://raw.githubusercontent.com/pekanshowroom-arch/v2ray-best10/main/output/sub-01.txt"
+    },
+    {
+      "name": "gh-miladtahanian-V2RayScrapeByCountry-sub-1",
+      "url": "https://raw.githubusercontent.com/miladtahanian/Config-Collector/main/mixed_iran.txt"
+    },
+    {
+      "name": "gh-miladtahanian-V2RayScrapeByCountry-Trojan",
+      "url": "https://raw.githubusercontent.com/miladtahanian/V2RayScrapeByCountry/main/output_configs/Trojan.txt"
+    },
+    {
+      "name": "gh-miladtahanian-V2RayScrapeByCountry-Vless",
+      "url": "https://raw.githubusercontent.com/miladtahanian/V2RayScrapeByCountry/main/output_configs/Vless.txt"
+    },
+    {
+      "name": "gh-miladtahanian-V2RayScrapeByCountry-Russia",
+      "url": "https://raw.githubusercontent.com/miladtahanian/V2RayScrapeByCountry/main/Countries/Russia.txt"
+    },
+    {
+      "name": "gh-CB-X2-Jun-Free-v2ray-node-nodes",
+      "url": "https://raw.githubusercontent.com/CB-X2-Jun/Free-v2ray-node/main/public/data/nodes.json"
+    },
+    {
+      "name": "gh-Maxsool-V2ray-U-vless",
+      "url": "https://raw.githubusercontent.com/Maxsool/V2ray-U/main/vless.txt"
+    },
+    {
+      "name": "gh-Maxsool-V2ray-U-vless-2",
+      "url": "https://raw.githubusercontent.com/Maxsool/V2ray-U/main/vless.json"
+    },
+    {
+      "name": "gh-fondy555-v2ray-subscribe",
+      "url": "https://raw.githubusercontent.com/fondy555/v2ray/main/subscribe.txt"
+    },
+    {
+      "name": "gh-Brown8600-free-vpn-sub-bilingual-11",
+      "url": "https://raw.githubusercontent.com/Brown8600/free-vpn-sub-bilingual/main/configs/11.txt"
+    },
+    {
+      "name": "gh-Brown8600-free-vpn-sub-bilingual-16",
+      "url": "https://raw.githubusercontent.com/Brown8600/free-vpn-sub-bilingual/main/configs/16.txt"
+    },
+    {
+      "name": "gh-Brown8600-free-vpn-sub-bilingual-18",
+      "url": "https://raw.githubusercontent.com/Brown8600/free-vpn-sub-bilingual/main/configs/18.txt"
+    },
+    {
+      "name": "gh-Brown8600-free-vpn-sub-bilingual-22",
+      "url": "https://raw.githubusercontent.com/Brown8600/free-vpn-sub-bilingual/main/configs/22.txt"
+    },
+    {
+      "name": "gh-nyeinkokoaung404-V2ray-Configs-Sub10",
+      "url": "https://raw.githubusercontent.com/nyeinkokoaung404/V2ray-Configs/main/Sub10.txt"
+    },
+    {
+      "name": "gh-momimamadrar-Config-v2ray-trojan",
+      "url": "https://raw.githubusercontent.com/momimamadrar/Config_v2ray/main/trojan.txt"
+    },
+    {
+      "name": "gh-momimamadrar-Config-v2ray-vless",
+      "url": "https://raw.githubusercontent.com/momimamadrar/Config_v2ray/main/vless.txt"
+    },
+    {
+      "name": "gh-momimamadrar-Config-v2ray-vmess",
+      "url": "https://raw.githubusercontent.com/momimamadrar/Config_v2ray/main/vmess.txt"
+    },
+    {
+      "name": "gh-momimamadrar-Config-v2ray-ss",
+      "url": "https://raw.githubusercontent.com/momimamadrar/Config_v2ray/main/ss.txt"
+    },
+    {
+      "name": "gh-mhyrv-v2ray-stash-sub",
+      "url": "https://raw.githubusercontent.com/mhyrv/v2ray-stash/main/output/sub.txt"
+    },
+    {
+      "name": "gh-mhyrv-v2ray-stash-sub-base64",
+      "url": "https://raw.githubusercontent.com/mhyrv/v2ray-stash/main/output/sub_base64.txt"
+    },
+    {
+      "name": "gh-mhyrv-v2ray-stash-sub-1",
+      "url": "http://www.gstatic.com/generate_204"
+    },
+    {
+      "name": "gh-MahanKenway-Pusheen-V2Ray-all-trojan",
+      "url": "https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/subscriptions/all-trojan.txt"
+    },
+    {
+      "name": "gh-MahanKenway-Pusheen-V2Ray-all-vless",
+      "url": "https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/subscriptions/all-vless.txt"
+    },
+    {
+      "name": "gh-MahanKenway-Pusheen-V2Ray-all-vmess",
+      "url": "https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/subscriptions/all-vmess.txt"
+    },
+    {
+      "name": "gh-MahanKenway-Pusheen-V2Ray-all",
+      "url": "https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/subscriptions/all.txt"
+    },
+    {
+      "name": "gh-farshid78-Free-v2ray-Configs-clash",
+      "url": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/fast/clash.yaml",
+      "format": "clash_yaml"
+    },
+    {
+      "name": "gh-farshid78-Free-v2ray-Configs-clash-2",
+      "url": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/google/clash.yaml",
+      "format": "clash_yaml"
+    },
+    {
+      "name": "gh-farshid78-Free-v2ray-Configs-clash-3",
+      "url": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/heavy/clash.yaml",
+      "format": "clash_yaml"
+    },
+    {
+      "name": "gh-farshid78-Free-v2ray-Configs-trojan",
+      "url": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/protocols/trojan.txt"
+    },
+    {
+      "name": "gh-vpnnav-vpnnav-github-io-sub-1",
+      "url": "https://scripts.sil.org/OFL"
+    },
+    {
+      "name": "gh-haiwanai-free-nodes-sub",
+      "url": "https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.txt"
+    },
+    {
+      "name": "gh-haiwanai-free-nodes-sub-2",
+      "url": "https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.yaml",
+      "format": "clash_yaml"
+    },
+    {
+      "name": "gh-trm8g466d4-source-v2ray-sub-v2ray-nodes-raw",
+      "url": "https://raw.githubusercontent.com/trm8g466d4-source/v2ray-sub/main/v2ray_nodes_raw.txt"
+    },
+    {
+      "name": "gh-twj0-subseek-sub-github",
+      "url": "https://raw.githubusercontent.com/twj0/subseek/master/data/sub_github.txt"
+    },
+    {
+      "name": "gh-twj0-subseek-sub-platform",
+      "url": "https://raw.githubusercontent.com/twj0/subseek/master/data/sub_platform.txt"
+    },
+    {
+      "name": "gh-twj0-subseek-sub-platform-base64",
+      "url": "https://raw.githubusercontent.com/twj0/subseek/master/data/sub_platform_base64.txt"
+    },
+    {
+      "name": "gh-ssbaxys-v2ray-configs-geo-configs",
+      "url": "https://raw.githubusercontent.com/ssbaxys/v2ray-configs/main/geo-configs.txt"
+    },
+    {
+      "name": "gh-ssbaxys-v2ray-configs-sub-1",
+      "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt"
+    },
+    {
+      "name": "gh-free-nodes-clashfree-clash20261126",
+      "url": "https://raw.githubusercontent.com/free-nodes/clashfree/main/clash20261126.yml",
+      "format": "clash_yaml"
+    },
+    {
+      "name": "gh-free-nodes-clashfree-clash20261127",
+      "url": "https://raw.githubusercontent.com/free-nodes/clashfree/main/clash20261127.yml",
+      "format": "clash_yaml"
+    },
+    {
+      "name": "gh-free-nodes-clashfree-clash20261128",
+      "url": "https://raw.githubusercontent.com/free-nodes/clashfree/main/clash20261128.yml",
+      "format": "clash_yaml"
+    },
+    {
+      "name": "gh-kudryash0vv-kudryash0vv-YKTFLOW-kudryash0vv-YKTFLOW-checked",
+      "url": "https://raw.githubusercontent.com/kudryash0vv/kudryash0vv.YKTFLOW/main/configs/kudryash0vv_YKTFLOW_checked.txt"
+    },
+    {
+      "name": "gh-LeilaoMi-AutoMergePublicNodes-Optimized-global-trojan",
+      "url": "https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/main/output/by_protocol/global_trojan.txt"
+    },
+    {
+      "name": "gh-LeilaoMi-AutoMergePublicNodes-Optimized-global-vless",
+      "url": "https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/main/output/by_protocol/global_vless.txt"
+    },
+    {
+      "name": "gh-LeilaoMi-AutoMergePublicNodes-Optimized-verified-vless",
+      "url": "https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/main/output/by_protocol/verified_vless.txt"
+    },
+    {
+      "name": "gh-LeilaoMi-AutoMergePublicNodes-Optimized-clash",
+      "url": "https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/main/tests/fixtures/protocols/clash.yaml",
+      "format": "clash_yaml"
+    },
+    {
+      "name": "gh-Joey1444-v2ray-nodes-sub",
+      "url": "https://raw.githubusercontent.com/Joey1444/v2ray-nodes/main/sub.txt"
+    },
+    {
+      "name": "gh-Joey1444-v2ray-nodes-sub-hktw-plain",
+      "url": "https://raw.githubusercontent.com/Joey1444/v2ray-nodes/main/sub-hktw-plain.txt"
+    },
+    {
+      "name": "gh-Parsabrg-nebula-vpn-sub-1",
+      "url": "https://www.cloudflare.com/cdn-cgi/trace"
+    },
+    {
+      "name": "gh-Parsabrg-nebula-vpn-sub-2",
+      "url": "https://api.$NEBULA_DOMAIN:8444/v1/routes/"
+    },
+    {
+      "name": "gh-Parsabrg-nebula-vpn-sub-3",
+      "url": "https://$host.$NEBULA_DOMAIN/v1/routes/"
+    },
+    {
+      "name": "gh-Parsabrg-nebula-vpn-sub-4",
+      "url": "https://api.$NEBULA_DOMAIN:8444/metrics"
+    },
+    {
+      "name": "gh-Parsabrg-nebula-vpn-sub-5",
+      "url": "https://$1.$NEBULA_DOMAIN:8444$2"
+    },
+    {
+      "name": "gh-Parsabrg-nebula-vpn-sub-6",
+      "url": "https://$NEBULA_DOMAIN:8445/v1/admin/audit-log"
+    },
+    {
+      "name": "gh-Parsabrg-nebula-vpn-sub-7",
+      "url": "https://pypi.org/"
+    },
+    {
+      "name": "gh-Parsabrg-nebula-vpn-sub-8",
+      "url": "https://api.$NEBULA_DOMAIN/v1/routes/"
+    },
+    {
+      "name": "gh-komoterdon-free-sub-sub",
+      "url": "https://raw.githubusercontent.com/komoterdon/free-sub/main/sub.txt"
+    },
+    {
+      "name": "gh-chenzhihan1751-cyber-node-sub-zixf-v2ray",
+      "url": "https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/v2ray.txt"
+    },
+    {
+      "name": "gh-chenzhihan1751-cyber-node-sub-zixf-base64",
+      "url": "https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/base64.txt"
+    },
+    {
+      "name": "gh-chenzhihan1751-cyber-node-sub-zixf-sub-1",
+      "url": "https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub"
+    },
+    {
+      "name": "gh-chenzhihan1751-cyber-node-sub-zixf-sub-4",
+      "url": "https://raw.githubusercontent.com/mfuu/FreeProxies/main/sub"
+    },
+    {
+      "name": "gh-chenzhihan1751-cyber-node-sub-zixf-sub-10",
+      "url": "https://raw.gitmirror.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt"
+    },
+    {
+      "name": "gh-chenzhihan1751-cyber-node-sub-zixf-sub-11",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt"
+    },
+    {
+      "name": "gh-chenzhihan1751-cyber-node-sub-zixf-sub-12",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt"
+    },
+    {
+      "name": "gh-Piwqust-V2pn-clash",
+      "url": "https://raw.githubusercontent.com/Piwqust/V2pn/v2pn/hub/test/fixtures/clash.yaml",
+      "format": "clash_yaml"
+    },
+    {
+      "name": "gh-RichTiTAN-V2rayTested-working-configs-general",
+      "url": "https://raw.githubusercontent.com/RichTiTAN/V2rayTested/main/working_configs_general.txt"
+    },
+    {
+      "name": "gh-RichTiTAN-V2rayTested-working-configs-phase6",
+      "url": "https://raw.githubusercontent.com/RichTiTAN/V2rayTested/main/working_configs_phase6.txt"
+    },
+    {
+      "name": "gh-pctaha501-create-FreeVPN-Subscription-Mirror-v2ray",
+      "url": "https://raw.githubusercontent.com/pctaha501-create/FreeVPN-Subscription-Mirror/main/output/v2ray.txt"
+    },
+    {
+      "name": "gh-pctaha501-create-FreeVPN-Subscription-Mirror-v2ray-base64",
+      "url": "https://raw.githubusercontent.com/pctaha501-create/FreeVPN-Subscription-Mirror/main/output/v2ray-base64.txt"
+    },
+    {
+      "name": "gh-3000S-HTTP-sNSub-trojan",
+      "url": "https://raw.githubusercontent.com/3000S-HTTP/sNSub/main/output/trojan.txt"
+    },
+    {
+      "name": "gh-3000S-HTTP-sNSub-vmess",
+      "url": "https://raw.githubusercontent.com/3000S-HTTP/sNSub/main/output/vmess.txt"
     }
   ]
 }
