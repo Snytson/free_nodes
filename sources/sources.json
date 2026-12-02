@@ -12,7 +12,10 @@
     },
     {
       "name": "MatinGhanbari-trojan",
-      "url": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/trojan.txt"
+      "url": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/trojan.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "MatinGhanbari-vless",
@@ -6161,7 +6164,10 @@
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-120",
-      "url": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub"
+      "url": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-126",
@@ -6631,7 +6637,10 @@
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-514",
-      "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.txt"
+      "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-515",
@@ -6810,63 +6819,108 @@
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-570",
-      "url": "https://raw.githubusercontent.com/go4sharing/sub/main/sub.yaml"
+      "url": "https://raw.githubusercontent.com/go4sharing/sub/main/sub.yaml",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-572",
-      "url": "https://raw.githubusercontent.com/gooooooooooooogle/Clash-Config/main/Clash.yaml"
+      "url": "https://raw.githubusercontent.com/gooooooooooooogle/Clash-Config/main/Clash.yaml",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-574",
-      "url": "https://raw.githubusercontent.com/HalyavusVPNUS/Configs/refs/heads/main/LexaVercel.txt"
+      "url": "https://raw.githubusercontent.com/HalyavusVPNUS/Configs/refs/heads/main/LexaVercel.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-575",
-      "url": "https://raw.githubusercontent.com/HalyavusVPNUS/halyava-vpn-sub-lte/refs/heads/main/subs/free/lte"
+      "url": "https://raw.githubusercontent.com/HalyavusVPNUS/halyava-vpn-sub-lte/refs/heads/main/subs/free/lte",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-579",
-      "url": "https://raw.githubusercontent.com/hamedp-71/clash_new/refs/heads/main/hp.yaml"
+      "url": "https://raw.githubusercontent.com/hamedp-71/clash_new/refs/heads/main/hp.yaml",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-581",
-      "url": "https://raw.githubusercontent.com/hamedp-71/hy2/refs/heads/main/hp.txt"
+      "url": "https://raw.githubusercontent.com/hamedp-71/hy2/refs/heads/main/hp.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-582",
-      "url": "https://raw.githubusercontent.com/harrylisen/aggregator/main/aggregate/data/proxies.yaml"
+      "url": "https://raw.githubusercontent.com/harrylisen/aggregator/main/aggregate/data/proxies.yaml",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-613",
-      "url": "https://raw.githubusercontent.com/Huibq/TrojanLinks/master/links/ss"
+      "url": "https://raw.githubusercontent.com/Huibq/TrojanLinks/master/links/ss",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-615",
-      "url": "https://raw.githubusercontent.com/Huibq/TrojanLinks/master/links/ssr"
+      "url": "https://raw.githubusercontent.com/Huibq/TrojanLinks/master/links/ssr",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-616",
-      "url": "https://raw.githubusercontent.com/Huibq/TrojanLinks/master/links/temporary"
+      "url": "https://raw.githubusercontent.com/Huibq/TrojanLinks/master/links/temporary",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-617",
-      "url": "https://raw.githubusercontent.com/Huibq/TrojanLinks/master/links/trojan"
+      "url": "https://raw.githubusercontent.com/Huibq/TrojanLinks/master/links/trojan",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-622",
-      "url": "https://raw.githubusercontent.com/iampedii/whitedns-sub/refs/heads/main/mihomo.yaml"
+      "url": "https://raw.githubusercontent.com/iampedii/whitedns-sub/refs/heads/main/mihomo.yaml",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-623",
-      "url": "https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/trojan"
+      "url": "https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/trojan",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-625",
-      "url": "https://raw.githubusercontent.com/igeekshare/GeekshareFreeNode/main/clash/Geekshare.yaml"
+      "url": "https://raw.githubusercontent.com/igeekshare/GeekshareFreeNode/main/clash/Geekshare.yaml",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-627",
-      "url": "https://raw.githubusercontent.com/imboys/proxyForClash/refs/heads/master/free%20proxy.yml"
+      "url": "https://raw.githubusercontent.com/imboys/proxyForClash/refs/heads/master/free%20proxy.yml",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-629",
@@ -6874,31 +6928,52 @@
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-630",
-      "url": "https://raw.githubusercontent.com/IranianCypherpunks/Xray/main/Sub"
+      "url": "https://raw.githubusercontent.com/IranianCypherpunks/Xray/main/Sub",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-631",
-      "url": "https://raw.githubusercontent.com/IranianCypherpunks/Xray/refs/heads/main/Sub"
+      "url": "https://raw.githubusercontent.com/IranianCypherpunks/Xray/refs/heads/main/Sub",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-634",
-      "url": "https://raw.githubusercontent.com/itsyebekhe/PSG/main/subscriptions/clash/mix"
+      "url": "https://raw.githubusercontent.com/itsyebekhe/PSG/main/subscriptions/clash/mix",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-635",
-      "url": "https://raw.githubusercontent.com/itxve/fetch-clash-node/main/node/ClashNode.yaml"
+      "url": "https://raw.githubusercontent.com/itxve/fetch-clash-node/main/node/ClashNode.yaml",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-641",
-      "url": "https://raw.githubusercontent.com/justVisiting992/xray-Config-Collector/main/hy2_iran.txt"
+      "url": "https://raw.githubusercontent.com/justVisiting992/xray-Config-Collector/main/hy2_iran.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-649",
-      "url": "https://raw.githubusercontent.com/kevin-wud/v2ray-node/main/clash.yaml"
+      "url": "https://raw.githubusercontent.com/kevin-wud/v2ray-node/main/clash.yaml",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-651",
-      "url": "https://raw.githubusercontent.com/Kolandone/v2raycollector/refs/heads/main/ss.txt"
+      "url": "https://raw.githubusercontent.com/Kolandone/v2raycollector/refs/heads/main/ss.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-02T14:32:29Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-652",
