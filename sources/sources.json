@@ -3144,7 +3144,10 @@
     },
     {
       "name": "gh-aviamastersgh-vpn-free-russia-sub-1",
-      "url": "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt"
+      "url": "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-04T23:43:59Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-aviamastersgh-vpn-free-russia-ru-configs",
@@ -5841,7 +5844,10 @@
     {
       "name": "gh-kooker-FreeSubsCheck-mihomo",
       "url": "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/mihomo.yaml",
-      "format": "clash_yaml"
+      "format": "clash_yaml",
+      "disabled": true,
+      "disabled_at": "2026-12-04T23:43:59Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-cybersecplayground-V2Hive-all-trojan",
@@ -5885,11 +5891,6 @@
       "disabled": true,
       "disabled_at": "2026-12-03T18:50:04Z",
       "disabled_reason": "no_verified_nodes"
-    },
-    {
-      "name": "gh-v2raydog-node-free-nodes-clash",
-      "url": "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/clash.yaml",
-      "format": "clash_yaml"
     },
     {
       "name": "gh-v2raydog-node-free-nodes-nodes",
