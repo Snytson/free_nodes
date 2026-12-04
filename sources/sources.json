@@ -997,7 +997,10 @@
     },
     {
       "name": "vpnineh-trojan",
-      "url": "https://raw.githubusercontent.com/vpnineh/configs-collector-v2ray/main/sub/protocols/trojan.txt"
+      "url": "https://raw.githubusercontent.com/vpnineh/configs-collector-v2ray/main/sub/protocols/trojan.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-04T13:54:03Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "vpnineh-shadowsocks",
@@ -5790,7 +5793,10 @@
     },
     {
       "name": "gh-sorenadev-dev-v2rayCollector-speed-shatel",
-      "url": "https://raw.githubusercontent.com/sorenadev-dev/v2rayCollector/main/sub/speed-shatel.txt"
+      "url": "https://raw.githubusercontent.com/sorenadev-dev/v2rayCollector/main/sub/speed-shatel.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-04T13:54:03Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-igareck-vpn-configs-for-russia-sub-21-2",
@@ -5887,11 +5893,17 @@
     },
     {
       "name": "gh-v2raydog-node-free-nodes-nodes",
-      "url": "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/nodes.txt"
+      "url": "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/nodes.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-04T13:54:03Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-v2raydog-node-free-nodes-v2ray",
-      "url": "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/v2ray.txt"
+      "url": "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/v2ray.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-04T13:54:03Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-mani-moh-pattn-trojan",
@@ -5899,7 +5911,10 @@
     },
     {
       "name": "gh-mani-moh-pattn-lite500",
-      "url": "https://raw.githubusercontent.com/mani-moh/pattn/master/subs/lite500.txt"
+      "url": "https://raw.githubusercontent.com/mani-moh/pattn/master/subs/lite500.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-04T13:54:03Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-mani-moh-pattn-lite500-base64",
@@ -6267,7 +6282,10 @@
     },
     {
       "name": "gh-tqsmmm-v2ray-sub-sub",
-      "url": "https://raw.githubusercontent.com/tqsmmm/v2ray-sub/main/sub.txt"
+      "url": "https://raw.githubusercontent.com/tqsmmm/v2ray-sub/main/sub.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-04T13:54:03Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-tqsmmm-v2ray-sub-clash",
@@ -6283,19 +6301,31 @@
     },
     {
       "name": "gh-wenxig-alvin9999-sub-sub",
-      "url": "https://raw.githubusercontent.com/wenxig/alvin9999-sub/main/data/sub.txt"
+      "url": "https://raw.githubusercontent.com/wenxig/alvin9999-sub/main/data/sub.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-04T13:54:03Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-wenxig-alvin9999-sub-sub-1",
-      "url": "https://dns.alidns.com/dns-query,https://doh.pub/dns-query"
+      "url": "https://dns.alidns.com/dns-query,https://doh.pub/dns-query",
+      "disabled": true,
+      "disabled_at": "2026-12-04T13:54:03Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-wenxig-alvin9999-sub-sub-2",
-      "url": "https://1.0.0.1/dns-query,tls://dns.google"
+      "url": "https://1.0.0.1/dns-query,tls://dns.google",
+      "disabled": true,
+      "disabled_at": "2026-12-04T13:54:03Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-wenxig-alvin9999-sub-sub-3",
-      "url": "http://www.gstatic.com/generate_204,interval"
+      "url": "http://www.gstatic.com/generate_204,interval",
+      "disabled": true,
+      "disabled_at": "2026-12-04T13:54:03Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-0xRadikal-Free-v2ray-Configs-clash-3",
