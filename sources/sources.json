@@ -4412,7 +4412,10 @@
     {
       "name": "gh-lorenzazy7kenyon-free-vpn-subscriptions-clash",
       "url": "https://raw.githubusercontent.com/lorenzazy7kenyon/free-vpn-subscriptions/main/output/clash.yaml",
-      "format": "clash_yaml"
+      "format": "clash_yaml",
+      "disabled": true,
+      "disabled_at": "2026-12-05T17:34:00Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-lorenzazy7kenyon-free-vpn-subscriptions-v2ray-base64",
@@ -6125,7 +6128,10 @@
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-86",
-      "url": "https://raw.githubusercontent.com/liketolivefree/kobabi/refs/heads/main/sub"
+      "url": "https://raw.githubusercontent.com/liketolivefree/kobabi/refs/heads/main/sub",
+      "disabled": true,
+      "disabled_at": "2026-12-05T17:34:00Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-88",
@@ -7015,7 +7021,10 @@
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-629",
-      "url": "https://raw.githubusercontent.com/inaz266/In-az-26/refs/heads/main/filtee.txt"
+      "url": "https://raw.githubusercontent.com/inaz266/In-az-26/refs/heads/main/filtee.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-05T17:34:00Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Delta-Kronecker-V2ray-Config-sub-630",
