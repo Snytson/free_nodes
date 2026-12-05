@@ -1,0 +1,321 @@
+{
+  "schema": 11,
+  "generated_at": "2026-12-05T17:34:00Z",
+  "tcp_reachable_total": 84467,
+  "xray_included": 1969,
+  "config_conversion_failed": 21733,
+  "active": 0,
+  "backup": 1969,
+  "failed_after_core": 82498,
+  "healthy": 1969,
+  "published_total": 1969,
+  "countries": 33,
+  "published_by_country": {
+    "AU": {
+      "active": 0,
+      "backup": 1,
+      "total": 1
+    },
+    "BG": {
+      "active": 0,
+      "backup": 9,
+      "total": 9
+    },
+    "CA": {
+      "active": 0,
+      "backup": 8,
+      "total": 8
+    },
+    "CH": {
+      "active": 0,
+      "backup": 27,
+      "total": 27
+    },
+    "DE": {
+      "active": 0,
+      "backup": 161,
+      "total": 161
+    },
+    "EE": {
+      "active": 0,
+      "backup": 9,
+      "total": 9
+    },
+    "ES": {
+      "active": 0,
+      "backup": 18,
+      "total": 18
+    },
+    "FI": {
+      "active": 0,
+      "backup": 33,
+      "total": 33
+    },
+    "FR": {
+      "active": 0,
+      "backup": 52,
+      "total": 52
+    },
+    "GB": {
+      "active": 0,
+      "backup": 46,
+      "total": 46
+    },
+    "GR": {
+      "active": 0,
+      "backup": 2,
+      "total": 2
+    },
+    "HK": {
+      "active": 0,
+      "backup": 14,
+      "total": 14
+    },
+    "IE": {
+      "active": 0,
+      "backup": 1,
+      "total": 1
+    },
+    "IN": {
+      "active": 0,
+      "backup": 29,
+      "total": 29
+    },
+    "IR": {
+      "active": 0,
+      "backup": 2,
+      "total": 2
+    },
+    "IT": {
+      "active": 0,
+      "backup": 16,
+      "total": 16
+    },
+    "JP": {
+      "active": 0,
+      "backup": 302,
+      "total": 302
+    },
+    "KR": {
+      "active": 0,
+      "backup": 9,
+      "total": 9
+    },
+    "KZ": {
+      "active": 0,
+      "backup": 5,
+      "total": 5
+    },
+    "LT": {
+      "active": 0,
+      "backup": 12,
+      "total": 12
+    },
+    "LV": {
+      "active": 0,
+      "backup": 8,
+      "total": 8
+    },
+    "MD": {
+      "active": 0,
+      "backup": 2,
+      "total": 2
+    },
+    "MY": {
+      "active": 0,
+      "backup": 5,
+      "total": 5
+    },
+    "NL": {
+      "active": 0,
+      "backup": 301,
+      "total": 301
+    },
+    "PL": {
+      "active": 0,
+      "backup": 79,
+      "total": 79
+    },
+    "RO": {
+      "active": 0,
+      "backup": 6,
+      "total": 6
+    },
+    "RU": {
+      "active": 0,
+      "backup": 51,
+      "total": 51
+    },
+    "SE": {
+      "active": 0,
+      "backup": 16,
+      "total": 16
+    },
+    "SG": {
+      "active": 0,
+      "backup": 44,
+      "total": 44
+    },
+    "TW": {
+      "active": 0,
+      "backup": 3,
+      "total": 3
+    },
+    "US": {
+      "active": 0,
+      "backup": 350,
+      "total": 350
+    },
+    "XX": {
+      "active": 0,
+      "backup": 347,
+      "total": 347
+    },
+    "ZA": {
+      "active": 0,
+      "backup": 1,
+      "total": 1
+    }
+  },
+  "country_names": {
+    "AU": "Australia",
+    "BG": "Bulgaria",
+    "CA": "Canada",
+    "CH": "Switzerland",
+    "DE": "Germany",
+    "EE": "Estonia",
+    "ES": "Spain",
+    "FI": "Finland",
+    "FR": "France",
+    "GB": "United Kingdom",
+    "GR": "Greece",
+    "HK": "Hong Kong",
+    "IE": "Ireland",
+    "IN": "India",
+    "IR": "Iran, Islamic Republic of",
+    "IT": "Italy",
+    "JP": "Japan",
+    "KR": "Korea, Republic of",
+    "KZ": "Kazakhstan",
+    "LT": "Lithuania",
+    "LV": "Latvia",
+    "MD": "Moldova, Republic of",
+    "MY": "Malaysia",
+    "NL": "Netherlands",
+    "PL": "Poland",
+    "RO": "Romania",
+    "RU": "Russian Federation",
+    "SE": "Sweden",
+    "SG": "Singapore",
+    "TW": "Taiwan, Province of China",
+    "US": "United States",
+    "XX": "XX",
+    "ZA": "South Africa"
+  },
+  "health_policy": "sing-box authenticated HTTPS response required before publication.",
+  "core": {
+    "schema": 1,
+    "name": "sing-box",
+    "repository": "SagerNet/sing-box",
+    "version": "1.14.4",
+    "revision": "c005f35300ce76427dc285481ec5695f5b179cd2",
+    "binary_sha256": "1264361b5f8868c8768f7555d3e77e20118bf503c41ac08bb290a0d99056aa3a",
+    "binary_bytes": 81416421,
+    "source": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.4"
+  },
+  "country_policy": "Cloudflare trace country; exit IP GeoLite2 then entry host for XX nodes",
+  "geoip_xx_fallback": {
+    "provider": "GeoLite2-Country",
+    "scope": "working_xx_only",
+    "attempted": 0,
+    "exit_ip_classified": 0,
+    "entry_host_classified": 0,
+    "classified": 0,
+    "unresolved": 0
+  },
+  "xray_success_endpoints": {
+    "cloudflare": 1622,
+    "example": 55,
+    "google": 224,
+    "microsoft": 68
+  },
+  "speed_ranking": {
+    "measured": 1127,
+    "unmeasured": 842,
+    "missing_shards": 0
+  },
+  "test_summary": {
+    "vless": {
+      "source_total": 60044,
+      "tested": 60044,
+      "working": 1786,
+      "failed": 58258,
+      "success_targets": {
+        "cloudflare": 1465,
+        "example": 51,
+        "google": 207,
+        "microsoft": 63
+      },
+      "published_after_dedup": 1786,
+      "failure_stages": {
+        "config": 512,
+        "connect": 46894,
+        "timeout": 3804,
+        "tls": 7048
+      }
+    },
+    "vmess": {
+      "source_total": 5507,
+      "tested": 5507,
+      "working": 64,
+      "failed": 5443,
+      "success_targets": {
+        "cloudflare": 48,
+        "example": 3,
+        "google": 8,
+        "microsoft": 5
+      },
+      "published_after_dedup": 64,
+      "failure_stages": {
+        "connect": 4842,
+        "timeout": 370,
+        "tls": 231
+      }
+    },
+    "trojan": {
+      "source_total": 17581,
+      "tested": 17581,
+      "working": 17,
+      "failed": 17564,
+      "success_targets": {
+        "cloudflare": 15,
+        "google": 2
+      },
+      "published_after_dedup": 17,
+      "failure_stages": {
+        "config": 3,
+        "connect": 15469,
+        "timeout": 248,
+        "tls": 1844
+      }
+    },
+    "shadowsocks": {
+      "source_total": 1335,
+      "tested": 1335,
+      "working": 102,
+      "failed": 1233,
+      "success_targets": {
+        "cloudflare": 94,
+        "example": 1,
+        "google": 7
+      },
+      "published_after_dedup": 102,
+      "failure_stages": {
+        "config": 14,
+        "connect": 965,
+        "timeout": 57,
+        "tls": 197
+      }
+    }
+  }
+}

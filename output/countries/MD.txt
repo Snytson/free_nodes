@@ -1,0 +1,2 @@
+vless://b2007e6b-9cc6-409d-8f54-76c23e4e1a57@143.246.200.104:443?flow=xtls-rprx-vision&security=tls&sni=fi3.yndx-game.com&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%94%92%B0%E2%80%8E%20%EF%BC%B3%EF%BC%A5%EF%BC%A7%EF%BC%A1%EF%BC%B2%EF%BC%AF
+vless://b2007e6b-9cc6-409d-8f54-76c23e4e1a57@143.246.200.104:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=fi3.yndx-game.com#0156
