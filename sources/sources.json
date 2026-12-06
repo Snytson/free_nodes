@@ -7120,11 +7120,17 @@
     },
     {
       "name": "gh-BIN-Network-Free-VPN-Configs-vless",
-      "url": "https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/vless.txt"
+      "url": "https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/vless.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-BIN-Network-Free-VPN-Configs-vmess",
-      "url": "https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/vmess.txt"
+      "url": "https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/vmess.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-scarletjess77-kova-sub-1",
@@ -7518,11 +7524,17 @@
     },
     {
       "name": "gh-Diversan313-apex-parser-alive-plain-trojan",
-      "url": "https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/other/protocols/trojan/alive_plain_trojan.txt"
+      "url": "https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/other/protocols/trojan/alive_plain_trojan.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Diversan313-apex-parser-alive-trojan",
-      "url": "https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/other/protocols/trojan/alive_trojan.txt"
+      "url": "https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/other/protocols/trojan/alive_trojan.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Diversan313-apex-parser-alive-plain-vless",
@@ -7530,7 +7542,10 @@
     },
     {
       "name": "gh-Diversan313-apex-parser-alive-vless",
-      "url": "https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/other/protocols/vless/alive_vless.txt"
+      "url": "https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/other/protocols/vless/alive_vless.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-VPNLK-online-VPNLK-online-vmess-sub",
@@ -7547,7 +7562,10 @@
     },
     {
       "name": "gh-Au1rxx-free-vpn-subscriptions-clash-0001",
-      "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0001.yaml"
+      "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0001.yaml",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Au1rxx-free-vpn-subscriptions-clash-0002",
@@ -7556,11 +7574,10 @@
     },
     {
       "name": "gh-LoneKingCode-free-proxy-db-trojan",
-      "url": "https://raw.githubusercontent.com/LoneKingCode/free-proxy-db/main/proxies/trojan.txt"
-    },
-    {
-      "name": "gh-LoneKingCode-free-proxy-db-v2ray",
-      "url": "https://raw.githubusercontent.com/LoneKingCode/free-proxy-db/main/proxies/v2ray.txt"
+      "url": "https://raw.githubusercontent.com/LoneKingCode/free-proxy-db/main/proxies/trojan.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-LoneKingCode-free-proxy-db-vless",
@@ -7579,14 +7596,6 @@
       "url": "https://raw.githubusercontent.com/ramin00542/GO_V2rayCollector_V2/main/output/temporary/telegram_all.txt"
     },
     {
-      "name": "gh-ramin00542-GO-V2rayCollector-V2-telegram-all-3",
-      "url": "https://raw.githubusercontent.com/ramin00542/GO_V2rayCollector_V2/main/archive/daily/2026-11-01/telegram_all.txt"
-    },
-    {
-      "name": "gh-ramin00542-GO-V2rayCollector-V2-telegram-all-4",
-      "url": "https://raw.githubusercontent.com/ramin00542/GO_V2rayCollector_V2/main/archive/daily/2026-11-02/telegram_all.txt"
-    },
-    {
       "name": "gh-NiREvil-vless-cf-for-pattng",
       "url": "https://raw.githubusercontent.com/NiREvil/vless/main/sub/cf-for-pattng.txt"
     },
@@ -7598,21 +7607,6 @@
     {
       "name": "gh-xyfqzy-free-nodes-base64",
       "url": "https://raw.githubusercontent.com/xyfqzy/free-nodes/main/docs/subscriptions/base64.txt"
-    },
-    {
-      "name": "gh-clashfreenodecom-clashfreenode-com-clash-20260910",
-      "url": "https://raw.githubusercontent.com/clashfreenodecom/clashfreenode.com/main/feed/clash-20260910.yaml",
-      "format": "clash_yaml"
-    },
-    {
-      "name": "gh-clashfreenodecom-clashfreenode-com-clash-20260913",
-      "url": "https://raw.githubusercontent.com/clashfreenodecom/clashfreenode.com/main/feed/clash-20260913.yaml",
-      "format": "clash_yaml"
-    },
-    {
-      "name": "gh-clashfreenodecom-clashfreenode-com-clash-20260916",
-      "url": "https://raw.githubusercontent.com/clashfreenodecom/clashfreenode.com/main/feed/clash-20260916.yaml",
-      "format": "clash_yaml"
     },
     {
       "name": "gh-mhyrzt-xrat-sub-1",
@@ -7655,10 +7649,6 @@
       "name": "gh-luckylukam-tel-fetch1-clash-untested",
       "url": "https://raw.githubusercontent.com/luckylukam/tel-fetch1/main/output/clash_untested.yaml",
       "format": "clash_yaml"
-    },
-    {
-      "name": "gh-luckylukam-tel-fetch1-configs-plain",
-      "url": "https://raw.githubusercontent.com/luckylukam/tel-fetch1/main/output/configs_plain.txt"
     },
     {
       "name": "gh-svinakraft-maker-FlareFeed-sub-1",
@@ -7745,10 +7735,6 @@
       "url": "https://vless.svinakraft.workers.dev/llms.txt"
     },
     {
-      "name": "gh-svinakraft-maker-FlareFeed-sub-23",
-      "url": "https://vless.svinakraft.workers.dev/llms-full.txt"
-    },
-    {
       "name": "gh-svinakraft-maker-FlareFeed-sub-24",
       "url": "https://vless.svinakraft.workers.dev/subscriptions.json"
     },
@@ -7770,15 +7756,24 @@
     },
     {
       "name": "gh-Arianlavi-RebeldevConfig-all-subscriptions",
-      "url": "https://raw.githubusercontent.com/Arianlavi/RebeldevConfig/main/RebelLink/all_subscriptions.txt"
+      "url": "https://raw.githubusercontent.com/Arianlavi/RebeldevConfig/main/RebelLink/all_subscriptions.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Arianlavi-RebeldevConfig-ss-subscriptions",
-      "url": "https://raw.githubusercontent.com/Arianlavi/RebeldevConfig/main/RebelLink/ss_subscriptions.txt"
+      "url": "https://raw.githubusercontent.com/Arianlavi/RebeldevConfig/main/RebelLink/ss_subscriptions.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Arianlavi-RebeldevConfig-vless-subscriptions",
-      "url": "https://raw.githubusercontent.com/Arianlavi/RebeldevConfig/main/RebelLink/vless_subscriptions.txt"
+      "url": "https://raw.githubusercontent.com/Arianlavi/RebeldevConfig/main/RebelLink/vless_subscriptions.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-nodesfree-v2raynode-clash",
@@ -7816,10 +7811,6 @@
     {
       "name": "gh-gfpcom-free-proxy-list-sub-5",
       "url": "https://raw.githubusercontent.com/xyfqzy/free-nodes/main/nodes/trojan.txt"
-    },
-    {
-      "name": "gh-gfpcom-free-proxy-list-sub-7",
-      "url": "https://raw.githubusercontent.com/ezgy1984/Aggregated-Split-ProxyList/refs/heads/main/trojan.txt"
     },
     {
       "name": "gh-gfpcom-free-proxy-list-sub-8",
@@ -7866,10 +7857,6 @@
       "url": "https://blankpaper.ir/free-sub/gh_gfp"
     },
     {
-      "name": "gh-gfpcom-free-proxy-list-sub-3-2",
-      "url": "https://raw.githubusercontent.com/vxiaov/free_proxies/refs/heads/main/links.txt"
-    },
-    {
       "name": "gh-gfpcom-free-proxy-list-sub-7-2",
       "url": "https://raw.githubusercontent.com/ssrsub/ssr/refs/heads/master/vmess.txt"
     },
@@ -7899,19 +7886,31 @@
     },
     {
       "name": "gh-Firmfox-Proxify-subscription-1",
-      "url": "https://raw.githubusercontent.com/Firmfox/Proxify/main/v2ray_configs/subscriptions/subscription-1.txt"
+      "url": "https://raw.githubusercontent.com/Firmfox/Proxify/main/v2ray_configs/subscriptions/subscription-1.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Firmfox-Proxify-subscription-10",
-      "url": "https://raw.githubusercontent.com/Firmfox/Proxify/main/v2ray_configs/subscriptions/subscription-10.txt"
+      "url": "https://raw.githubusercontent.com/Firmfox/Proxify/main/v2ray_configs/subscriptions/subscription-10.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Firmfox-Proxify-subscription-100",
-      "url": "https://raw.githubusercontent.com/Firmfox/Proxify/main/v2ray_configs/subscriptions/subscription-100.txt"
+      "url": "https://raw.githubusercontent.com/Firmfox/Proxify/main/v2ray_configs/subscriptions/subscription-100.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Firmfox-Proxify-subscription-101",
-      "url": "https://raw.githubusercontent.com/Firmfox/Proxify/main/v2ray_configs/subscriptions/subscription-101.txt"
+      "url": "https://raw.githubusercontent.com/Firmfox/Proxify/main/v2ray_configs/subscriptions/subscription-101.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-lexariley-v2ray-sub1",
@@ -8069,20 +8068,25 @@
       "url": "https://raw.githubusercontent.com/fondy555/v2ray/main/subscribe.txt"
     },
     {
-      "name": "gh-Brown8600-free-vpn-sub-bilingual-11",
-      "url": "https://raw.githubusercontent.com/Brown8600/free-vpn-sub-bilingual/main/configs/11.txt"
-    },
-    {
       "name": "gh-Brown8600-free-vpn-sub-bilingual-16",
-      "url": "https://raw.githubusercontent.com/Brown8600/free-vpn-sub-bilingual/main/configs/16.txt"
+      "url": "https://raw.githubusercontent.com/Brown8600/free-vpn-sub-bilingual/main/configs/16.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Brown8600-free-vpn-sub-bilingual-18",
-      "url": "https://raw.githubusercontent.com/Brown8600/free-vpn-sub-bilingual/main/configs/18.txt"
+      "url": "https://raw.githubusercontent.com/Brown8600/free-vpn-sub-bilingual/main/configs/18.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Brown8600-free-vpn-sub-bilingual-22",
-      "url": "https://raw.githubusercontent.com/Brown8600/free-vpn-sub-bilingual/main/configs/22.txt"
+      "url": "https://raw.githubusercontent.com/Brown8600/free-vpn-sub-bilingual/main/configs/22.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-nyeinkokoaung404-V2ray-Configs-Sub10",
@@ -8209,28 +8213,46 @@
     },
     {
       "name": "gh-LeilaoMi-AutoMergePublicNodes-Optimized-global-trojan",
-      "url": "https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/main/output/by_protocol/global_trojan.txt"
+      "url": "https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/main/output/by_protocol/global_trojan.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-LeilaoMi-AutoMergePublicNodes-Optimized-global-vless",
-      "url": "https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/main/output/by_protocol/global_vless.txt"
+      "url": "https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/main/output/by_protocol/global_vless.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-LeilaoMi-AutoMergePublicNodes-Optimized-verified-vless",
-      "url": "https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/main/output/by_protocol/verified_vless.txt"
+      "url": "https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/main/output/by_protocol/verified_vless.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-LeilaoMi-AutoMergePublicNodes-Optimized-clash",
       "url": "https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/main/tests/fixtures/protocols/clash.yaml",
-      "format": "clash_yaml"
+      "format": "clash_yaml",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Joey1444-v2ray-nodes-sub",
-      "url": "https://raw.githubusercontent.com/Joey1444/v2ray-nodes/main/sub.txt"
+      "url": "https://raw.githubusercontent.com/Joey1444/v2ray-nodes/main/sub.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Joey1444-v2ray-nodes-sub-hktw-plain",
-      "url": "https://raw.githubusercontent.com/Joey1444/v2ray-nodes/main/sub-hktw-plain.txt"
+      "url": "https://raw.githubusercontent.com/Joey1444/v2ray-nodes/main/sub-hktw-plain.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Parsabrg-nebula-vpn-sub-1",
@@ -8297,11 +8319,6 @@
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt"
     },
     {
-      "name": "gh-Piwqust-V2pn-clash",
-      "url": "https://raw.githubusercontent.com/Piwqust/V2pn/v2pn/hub/test/fixtures/clash.yaml",
-      "format": "clash_yaml"
-    },
-    {
       "name": "gh-RichTiTAN-V2rayTested-working-configs-general",
       "url": "https://raw.githubusercontent.com/RichTiTAN/V2rayTested/main/working_configs_general.txt"
     },
@@ -8319,11 +8336,17 @@
     },
     {
       "name": "gh-3000S-HTTP-sNSub-trojan",
-      "url": "https://raw.githubusercontent.com/3000S-HTTP/sNSub/main/output/trojan.txt"
+      "url": "https://raw.githubusercontent.com/3000S-HTTP/sNSub/main/output/trojan.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-3000S-HTTP-sNSub-vmess",
-      "url": "https://raw.githubusercontent.com/3000S-HTTP/sNSub/main/output/vmess.txt"
+      "url": "https://raw.githubusercontent.com/3000S-HTTP/sNSub/main/output/vmess.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T07:24:45Z",
+      "disabled_reason": "no_verified_nodes"
     }
   ]
 }
