@@ -682,10 +682,6 @@
       "url": "https://raw.githubusercontent.com/wuqb2i4f/xray-config-toolkit/refs/heads/main/output/base64/mix-uri"
     },
     {
-      "name": "yitong2333-proxy-minging",
-      "url": "https://raw.githubusercontent.com/yitong2333/proxy-minging/refs/heads/main/v2ray.txt"
-    },
-    {
       "name": "zhuhaiuk-free-nodes",
       "url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt"
     },
@@ -818,7 +814,10 @@
     },
     {
       "name": "flat447-v2ray-lists-white",
-      "url": "https://raw.githubusercontent.com/FLAT447/v2ray-lists/main/WHITE_FULL.txt"
+      "url": "https://raw.githubusercontent.com/FLAT447/v2ray-lists/main/WHITE_FULL.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "snakem982-proxypool-v2ray",
@@ -834,7 +833,10 @@
     {
       "name": "anaer-clash",
       "url": "https://anaer.github.io/Sub/clash.yaml",
-      "format": "clash_yaml"
+      "format": "clash_yaml",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "pornnewbee-free-vless",
@@ -5963,7 +5965,10 @@
     },
     {
       "name": "gh-Ashkan-m-v2ray-Sub",
-      "url": "https://raw.githubusercontent.com/Ashkan-m/v2ray/main/Sub.txt"
+      "url": "https://raw.githubusercontent.com/Ashkan-m/v2ray/main/Sub.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Ashkan-m-v2ray-sub-8",
@@ -7198,7 +7203,10 @@
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-1",
-      "url": "https://thordata.github.io/awesome-free-proxy-list/data/clash/all.yaml"
+      "url": "https://thordata.github.io/awesome-free-proxy-list/data/clash/all.yaml",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-2",
@@ -7234,7 +7242,10 @@
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-10",
-      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/clash/high-anon.yaml"
+      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/clash/high-anon.yaml",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-11",
@@ -7294,7 +7305,10 @@
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-1-2",
-      "url": "http://138.68.60.8:8080"
+      "url": "http://138.68.60.8:8080",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-2-2",
@@ -7330,7 +7344,10 @@
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-10-2",
-      "url": "http://103.237.102.191:11111"
+      "url": "http://103.237.102.191:11111",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-11-2",
@@ -7581,11 +7598,10 @@
     },
     {
       "name": "gh-LoneKingCode-free-proxy-db-vless",
-      "url": "https://raw.githubusercontent.com/LoneKingCode/free-proxy-db/main/proxies/vless.txt"
-    },
-    {
-      "name": "gh-NodeOOF-v2rayconfigtoPattNG-configs",
-      "url": "https://raw.githubusercontent.com/NodeOOF/v2rayconfigtoPattNG/main/configs.txt"
+      "url": "https://raw.githubusercontent.com/LoneKingCode/free-proxy-db/main/proxies/vless.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-ramin00542-GO-V2rayCollector-V2-telegram-all",
@@ -7997,7 +8013,10 @@
     },
     {
       "name": "gh-MaxFreudDrethe-VCC-grpc",
-      "url": "https://raw.githubusercontent.com/MaxFreudDrethe/VCC/main/configs/grpc.txt"
+      "url": "https://raw.githubusercontent.com/MaxFreudDrethe/VCC/main/configs/grpc.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Mehinator-Derafsh-derafsh-sub",
@@ -8057,11 +8076,17 @@
     },
     {
       "name": "gh-Maxsool-V2ray-U-vless",
-      "url": "https://raw.githubusercontent.com/Maxsool/V2ray-U/main/vless.txt"
+      "url": "https://raw.githubusercontent.com/Maxsool/V2ray-U/main/vless.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Maxsool-V2ray-U-vless-2",
-      "url": "https://raw.githubusercontent.com/Maxsool/V2ray-U/main/vless.json"
+      "url": "https://raw.githubusercontent.com/Maxsool/V2ray-U/main/vless.json",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-fondy555-v2ray-subscribe",
@@ -8122,19 +8147,31 @@
     },
     {
       "name": "gh-MahanKenway-Pusheen-V2Ray-all-trojan",
-      "url": "https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/subscriptions/all-trojan.txt"
+      "url": "https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/subscriptions/all-trojan.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-MahanKenway-Pusheen-V2Ray-all-vless",
-      "url": "https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/subscriptions/all-vless.txt"
+      "url": "https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/subscriptions/all-vless.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-MahanKenway-Pusheen-V2Ray-all-vmess",
-      "url": "https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/subscriptions/all-vmess.txt"
+      "url": "https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/subscriptions/all-vmess.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-MahanKenway-Pusheen-V2Ray-all",
-      "url": "https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/subscriptions/all.txt"
+      "url": "https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/subscriptions/all.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-farshid78-Free-v2ray-Configs-clash",
@@ -8256,35 +8293,59 @@
     },
     {
       "name": "gh-Parsabrg-nebula-vpn-sub-1",
-      "url": "https://www.cloudflare.com/cdn-cgi/trace"
+      "url": "https://www.cloudflare.com/cdn-cgi/trace",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Parsabrg-nebula-vpn-sub-2",
-      "url": "https://api.$NEBULA_DOMAIN:8444/v1/routes/"
+      "url": "https://api.$NEBULA_DOMAIN:8444/v1/routes/",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Parsabrg-nebula-vpn-sub-3",
-      "url": "https://$host.$NEBULA_DOMAIN/v1/routes/"
+      "url": "https://$host.$NEBULA_DOMAIN/v1/routes/",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Parsabrg-nebula-vpn-sub-4",
-      "url": "https://api.$NEBULA_DOMAIN:8444/metrics"
+      "url": "https://api.$NEBULA_DOMAIN:8444/metrics",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Parsabrg-nebula-vpn-sub-5",
-      "url": "https://$1.$NEBULA_DOMAIN:8444$2"
+      "url": "https://$1.$NEBULA_DOMAIN:8444$2",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Parsabrg-nebula-vpn-sub-6",
-      "url": "https://$NEBULA_DOMAIN:8445/v1/admin/audit-log"
+      "url": "https://$NEBULA_DOMAIN:8445/v1/admin/audit-log",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Parsabrg-nebula-vpn-sub-7",
-      "url": "https://pypi.org/"
+      "url": "https://pypi.org/",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Parsabrg-nebula-vpn-sub-8",
-      "url": "https://api.$NEBULA_DOMAIN/v1/routes/"
+      "url": "https://api.$NEBULA_DOMAIN/v1/routes/",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-komoterdon-free-sub-sub",
@@ -8320,11 +8381,17 @@
     },
     {
       "name": "gh-RichTiTAN-V2rayTested-working-configs-general",
-      "url": "https://raw.githubusercontent.com/RichTiTAN/V2rayTested/main/working_configs_general.txt"
+      "url": "https://raw.githubusercontent.com/RichTiTAN/V2rayTested/main/working_configs_general.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-RichTiTAN-V2rayTested-working-configs-phase6",
-      "url": "https://raw.githubusercontent.com/RichTiTAN/V2rayTested/main/working_configs_phase6.txt"
+      "url": "https://raw.githubusercontent.com/RichTiTAN/V2rayTested/main/working_configs_phase6.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-06T17:28:22Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-pctaha501-create-FreeVPN-Subscription-Mirror-v2ray",
