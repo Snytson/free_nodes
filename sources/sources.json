@@ -7210,7 +7210,10 @@
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-2",
-      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/clash/all.yaml"
+      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/clash/all.yaml",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-3",
@@ -7249,51 +7252,87 @@
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-11",
-      "url": "https://thordata.github.io/awesome-free-proxy-list/data/clash/stable.yaml"
+      "url": "https://thordata.github.io/awesome-free-proxy-list/data/clash/stable.yaml",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-12",
-      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/clash/stable.yaml"
+      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/clash/stable.yaml",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-13",
-      "url": "https://thordata.github.io/awesome-free-proxy-list/data/v2ray/all.txt"
+      "url": "https://thordata.github.io/awesome-free-proxy-list/data/v2ray/all.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-14",
-      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/v2ray/all.txt"
+      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/v2ray/all.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-15",
-      "url": "https://thordata.github.io/awesome-free-proxy-list/data/links/http.txt"
+      "url": "https://thordata.github.io/awesome-free-proxy-list/data/links/http.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-16",
-      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/links/http.txt"
+      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/links/http.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-17",
-      "url": "https://thordata.github.io/awesome-free-proxy-list/data/links/socks5.txt"
+      "url": "https://thordata.github.io/awesome-free-proxy-list/data/links/socks5.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-18",
-      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/links/socks5.txt"
+      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/links/socks5.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-19",
-      "url": "https://thordata.github.io/awesome-free-proxy-list/data/links/all.txt"
+      "url": "https://thordata.github.io/awesome-free-proxy-list/data/links/all.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-20",
-      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/links/all.txt"
+      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/links/all.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-21",
-      "url": "https://thordata.github.io/awesome-free-proxy-list/data/links/high-anon.txt"
+      "url": "https://thordata.github.io/awesome-free-proxy-list/data/links/high-anon.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-22",
-      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/links/high-anon.txt"
+      "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/links/high-anon.txt",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-23",
@@ -7312,7 +7351,10 @@
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-2-2",
-      "url": "http://159.203.61.169:3128"
+      "url": "http://159.203.61.169:3128",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-3-2",
@@ -7351,47 +7393,80 @@
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-11-2",
-      "url": "http://115.239.234.43:7302"
+      "url": "http://115.239.234.43:7302",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-12-2",
-      "url": "http://139.162.78.109:3128"
+      "url": "http://139.162.78.109:3128",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-13-2",
-      "url": "http://144.124.251.24:10326"
+      "url": "http://144.124.251.24:10326",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-14-2",
-      "url": "http://137.66.1.45:80"
+      "url": "http://137.66.1.45:80",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-15-2",
-      "url": "http://133.18.234.13:80"
+      "url": "http://133.18.234.13:80",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-16-2",
-      "url": "http://13.203.194.96:80"
+      "url": "http://13.203.194.96:80",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-17-2",
-      "url": "http://158.247.125.5:9443"
+      "url": "http://158.247.125.5:9443",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-18-2",
-      "url": "http://130.110.103.245:3128"
+      "url": "http://130.110.103.245:3128",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-19-2",
-      "url": "http://128.199.202.122:8080"
+      "url": "http://128.199.202.122:8080",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-20-2",
-      "url": "http://116.203.139.209:1080"
+      "url": "http://116.203.139.209:1080",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-21-2",
-      "url": "http://103.65.237.92:5678"
+      "url": "http://103.65.237.92:5678",
+      "disabled": true,
+      "disabled_at": "2026-12-07T07:48:56Z",
+      "disabled_reason": "no_verified_nodes"
     },
     {
       "name": "gh-Thordata-awesome-free-proxy-list-sub-22-2",
