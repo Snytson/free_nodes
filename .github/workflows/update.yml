@@ -72,6 +72,7 @@ jobs:
           python tests/test_share_daily_adapter.py
           python tests/test_freeproxydb_adapter.py
           python tests/test_outlinekeys_adapter.py
+          python tests/test_key_site_adapter.py
           python tests/test_publish_snapshot.py
           python -m unittest -v tests.test_singbox_pipeline
 
@@ -220,70 +221,25 @@ jobs:
           pattern: singbox-shard-*
           path: ${{ runner.temp }}/results
 
-      - name: Prepare GeoLite2 database for XX-only fallback
-        run: |
-          set -euo pipefail
-          mkdir -p data
-
-          if [ ! -s data/GeoLite2-Country.mmdb ]; then
-            curl --fail --location --silent --show-error \
-              'https://cdn.jsdelivr.net/npm/geolite2-country/GeoLite2-Country.mmdb.gz' \
-              --output /tmp/GeoLite2-Country.mmdb.gz
-
-            gzip -dc /tmp/GeoLite2-Country.mmdb.gz \
-              > data/GeoLite2-Country.mmdb
-          fi
-
-          test -s data/GeoLite2-Country.mmdb
-
-      - name: Build the sing-box verified catalog
+      - name: Build the sing-box protocols-only catalog
         run: |
           set -euo pipefail
           python scripts/singbox_pipeline/finalize.py \
             --candidates "$RUNNER_TEMP/candidates/singbox_candidates.json" \
             --results-root "$RUNNER_TEMP/results" \
             --output-root output \
-            --shards 8
+            --shards 8 \
+            --protocols-only
 
-          test -s output/metadata/index.json
-          test -s output/metadata/app_pool.json
-          test -s output/metadata/countries.json
-          test -s output/metadata/node_speeds.json
-          test -s output/metadata/source_health.json
+          for protocol in vless vmess trojan shadowsocks; do
+            test -s "output/protocols/${protocol}.txt"
+          done
+          test ! -d output/countries
+          test ! -d output/country_shards
+          test ! -d output/metadata
 
-      - name: Build and sign catalog manifest
-        env:
-          CATALOG_SIGNING_PRIVATE_KEY_B64: ${{ secrets.CATALOG_SIGNING_PRIVATE_KEY_B64 }}
-          REQUIRE_CATALOG_SIGNATURE: '1'
-        run: |
-          set -euo pipefail
-          python scripts/sign_catalog.py
-          test -s output/metadata/catalog_manifest.json
-          test -s output/metadata/catalog_manifest.sig
-
-      - name: Apply the source health verdicts to the source catalog
-        env:
-          CATALOG_BRANCH: ${{ github.event.repository.default_branch }}
-        run: |
-          set -euo pipefail
-          python scripts/source_health.py \
-            --ledger output/metadata/source_health.json \
-            --sources sources/sources.json
-          git --no-pager diff --stat -- sources/sources.json || true
-
-      - name: Restore previous catalog on failure
-        if: failure()
-        run: |
-          git checkout HEAD -- output/ sources/ || true
-
-      - name: Publish latest catalog snapshot
+      - name: Publish latest protocols snapshot
         if: success()
         env:
           CATALOG_BRANCH: ${{ github.event.repository.default_branch }}
         run: python scripts/publish_snapshot.py catalog
-
-      - name: Publish the pruned source catalog
-        if: success()
-        env:
-          CATALOG_BRANCH: ${{ github.event.repository.default_branch }}
-        run: python scripts/publish_snapshot.py sources

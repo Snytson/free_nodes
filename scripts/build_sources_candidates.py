@@ -7,11 +7,13 @@ import time
 from pathlib import Path
 
 import update_catalog as catalog
+import v2nodes_adapter
 from freev2raynodes_adapter import candidate_urls
 from freeproxydb_adapter import collect_freeproxydb
 from clashxw_daily_adapter import collect_clashxw_daily
 from share_daily_adapter import collect_share_daily
 from outlinekeys_adapter import collect_outlinekeys
+from key_site_adapter import collect_openkeys, collect_vlesskey
 from kort0881_adapter import collect_kort0881
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -69,6 +71,13 @@ def normalize_adapter_rows(items: list[dict], source_name: str) -> list[dict]:
                     seen_uris.add(identity)
                     rows.append(row)
     return rows
+
+
+def collect_v2nodes():
+    """Collect v2nodes links while preserving literal/structured share links."""
+    uris = v2nodes_adapter.collect(start_url=v2nodes_adapter.BASE,
+                                   max_pages=10, preserve_original=True)
+    return catalog.parse_uri_records(uris, "v2nodes") if uris else []
 
 
 def load_clashxw_cache() -> list[dict]:
@@ -145,6 +154,9 @@ def main() -> int:
     collect_special("ClashXW-Daily", collect_clashxw_daily, rows, health, normalize=True)
     collect_special("ShareDaily-Clash", collect_share_daily, rows, health, normalize=True)
     collect_special("OutlineKeys-Daily", collect_outlinekeys, rows, health, normalize=True)
+    collect_special("vlesskey", collect_vlesskey, rows, health, normalize=True)
+    collect_special("openkeys", collect_openkeys, rows, health, normalize=True)
+    collect_special("v2nodes", collect_v2nodes, rows, health)
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({

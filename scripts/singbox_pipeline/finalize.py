@@ -210,6 +210,8 @@ def main() -> int:
     parser.add_argument("--shards", type=int, default=8)
     parser.add_argument("--source-freshness", type=Path)
     parser.add_argument("--cache-root", type=Path)
+    parser.add_argument("--protocols-only", action="store_true",
+                        help="only write output/protocols/*.txt; remove all other output trees")
     parser.add_argument("--source-stale-hours", type=float, default=source_health.STALE_HOURS)
     parser.add_argument("--source-invalid-hours", type=float, default=source_health.INVALID_HOURS)
     parser.add_argument("--source-prune-budget", type=int, default=source_health.PRUNE_BUDGET)
@@ -233,25 +235,26 @@ def main() -> int:
         name = source_health.canonical_source(str(row.get("source") or "UNKNOWN"), source_names)
         verified_by_source[name] = verified_by_source.get(name, 0) + 1
 
-    xx_rows = [row for row in rows if not ISO.fullmatch(str(row.get("country") or "").upper())]
     for row in rows:
         row["country"] = str(row.get("country") or "XX").upper()
     geoip_attempted = 0
     geoip_classified = 0
     exit_classified = 0
     entry_classified = 0
-    if xx_rows:
-        with ThreadPoolExecutor(max_workers=64) as pool:
-            results = list(pool.map(fallback_country, xx_rows))
-        for row, (code, source) in zip(xx_rows, results):
-            geoip_attempted += 1
-            if code != "XX":
-                row["country"] = code
-                geoip_classified += 1
-                if source == "exit_ip":
-                    exit_classified += 1
-                else:
-                    entry_classified += 1
+    if not args.protocols_only:
+        xx_rows = [row for row in rows if not ISO.fullmatch(str(row.get("country") or "").upper())]
+        if xx_rows:
+            with ThreadPoolExecutor(max_workers=64) as pool:
+                results = list(pool.map(fallback_country, xx_rows))
+            for row, (code, source) in zip(xx_rows, results):
+                geoip_attempted += 1
+                if code != "XX":
+                    row["country"] = code
+                    geoip_classified += 1
+                    if source == "exit_ip":
+                        exit_classified += 1
+                    else:
+                        entry_classified += 1
 
     rows.sort(key=lambda row: (PROTOCOL_ORDER.index(str(row["protocol"])), int(row["index"])))
     identity_seen: set[str] = set()
@@ -268,6 +271,24 @@ def main() -> int:
     rows = unique
 
     output = args.output_root
+    if args.protocols_only:
+        for name in ("countries", "country_shards", "metadata", "active", "backup", "protocols"):
+            path = output / name
+            if path.exists():
+                shutil.rmtree(path)
+        protocol_rows: dict[str, list[str]] = {protocol: [] for protocol in PROTOCOL_ORDER}
+        for row in rows:
+            protocol_rows[str(row["protocol"])].append(str(row["raw"]))
+        (output / "protocols").mkdir(parents=True, exist_ok=True)
+        for protocol in PROTOCOL_ORDER:
+            write_lines(output / "protocols" / PROTOCOL_FILENAME[protocol], protocol_rows[protocol])
+        counts = ",".join(f"{p}={len(protocol_rows[p])}" for p in PROTOCOL_ORDER)
+        print(
+            f"OK PROTOCOLS-ONLY tested={sum(accounting['tested'].values())} "
+            f"published={len(rows)} duplicates_removed={duplicates} {counts}"
+        )
+        return 0
+
     metadata = output / "metadata"
     # The source ledger is committed with the catalog, so it must be read before
     # the output tree is rebuilt from this run.

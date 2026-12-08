@@ -26,7 +26,7 @@ from share_link_extractor import extract_uri_records
 BASE_URL = "https://outlinekeys.com/"
 CACHE_PATH = Path(__file__).resolve().parents[1] / "output" / "metadata" / "outlinekeys_daily_cache.json"
 WINDOW_SECONDS = 24 * 60 * 60
-MAX_PAGES = 500
+MAX_PAGES = 10  # hard cap: never crawl more than ten index pages
 REQUEST_TIMEOUT = 20
 REQUEST_DELAY_SECONDS = 0.10
 URI_RE = re.compile(r"(?i)(?:vless|vmess|trojan|ss)://[^\s<>\"']+")

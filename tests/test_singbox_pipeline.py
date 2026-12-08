@@ -300,6 +300,21 @@ class FinalizeTests(unittest.TestCase):
         self.assertEqual((output / "country_shards" / "US" / "000.txt").is_file(), True)
         self.assertEqual((output / "metadata" / "freeproxydb_cache.json").read_text(encoding="utf-8"), "{}\n")
 
+        # protocols-only rebuilds the output tree without countries/shards/metadata.
+        protocols_only = subprocess.run(
+            [sys.executable, str(ROOT / "scripts" / "singbox_pipeline" / "finalize.py"),
+             "--candidates", str(candidates), "--results-root", str(results),
+             "--output-root", str(output), "--shards", "2", "--protocols-only"],
+            capture_output=True, text=True,
+        )
+        self.assertEqual(protocols_only.returncode, 0, protocols_only.stderr)
+        self.assertIn("OK PROTOCOLS-ONLY", protocols_only.stdout)
+        self.assertFalse((output / "countries").exists())
+        self.assertFalse((output / "country_shards").exists())
+        self.assertFalse((output / "metadata").exists())
+        self.assertEqual((output / "protocols" / "vless.txt").read_text(encoding="utf-8").splitlines(),
+                         [nodes[0]["uri"], nodes[1]["uri"]])
+
 
 @unittest.skipUnless(SINGBOX, "SINGBOX_BINARY is not set")
 class IntegrationTests(unittest.TestCase):

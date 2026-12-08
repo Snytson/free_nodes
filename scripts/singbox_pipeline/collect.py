@@ -94,12 +94,12 @@ def collect_telegram() -> tuple[list[dict], list[dict]]:
     return rows, health
 
 
-def collect_v2nodes(max_pages: int = 5000) -> tuple[list[dict], list[dict]]:
+def collect_v2nodes(max_pages: int = 10) -> tuple[list[dict], list[dict]]:
     started = time.perf_counter()
     try:
         uris = v2nodes_adapter.collect(
             start_url=v2nodes_adapter.BASE,
-            max_pages=max_pages,
+            max_pages=max(1, min(10, int(max_pages))),
             preserve_original=True,
         )
         rows = catalog.parse_uri_records(uris, "v2nodes") if uris else []
@@ -128,7 +128,7 @@ def collect_all(
     skip_specials: bool = False,
     skip_telegram: bool = False,
     skip_v2nodes: bool = False,
-    v2nodes_max_pages: int = 5000,
+    v2nodes_max_pages: int = 10,
 ) -> tuple[list[dict], list[dict], dict[str, str]]:
     cfg = json.loads(sources_path.read_text(encoding="utf-8"))
     rows: list[dict] = []
@@ -180,6 +180,8 @@ def collect_all(
         specials.collect_special("ClashXW-Daily", specials.collect_clashxw_daily, rows, health, normalize=True)
         specials.collect_special("ShareDaily-Clash", specials.collect_share_daily, rows, health, normalize=True)
         specials.collect_special("OutlineKeys-Daily", specials.collect_outlinekeys, rows, health, normalize=True)
+        specials.collect_special("vlesskey", specials.collect_vlesskey, rows, health, normalize=True)
+        specials.collect_special("openkeys", specials.collect_openkeys, rows, health, normalize=True)
     if not skip_specials and not skip_telegram:
         telegram_rows, telegram_health = collect_telegram()
         rows.extend(telegram_rows)
@@ -260,7 +262,7 @@ def main() -> int:
     parser.add_argument("--skip-specials", action="store_true")
     parser.add_argument("--skip-telegram", action="store_true")
     parser.add_argument("--skip-v2nodes", action="store_true")
-    parser.add_argument("--v2nodes-max-pages", type=int, default=5000)
+    parser.add_argument("--v2nodes-max-pages", type=int, default=10)
     args = parser.parse_args()
 
     allowed_ports = set(args.allowed_ports or DEFAULT_PORTS)
